@@ -1,181 +1,995 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portfolio of Shadrack, a software engineer specializing in modern web development, UI/UX design, Data Science and innovative solutions.">
-    <meta name="author" content="Shadrack">
-    <meta property="og:title" content="Shadrack ">
-    <meta property="og:description" content="Crafting elegant, efficient, and user-centric software solutions.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://sheddysilicon.netlify.app">
-    <meta property="og:image" content="https://sheddysilicon.netlify.app/images/og-image.jpg">
-    <title>sheddysilicon</title>
+    <meta name="description" content="Sheddysilicon: portfolio of Shadrack, a software &amp; ML engineer from Tanzania building elegant, efficient, user-centric web and data solutions." />
+    <meta name="author" content="Shadrack" />
+    <meta property="og:title" content="Sheddysilicon" />
+    <meta property="og:description" content="Crafting elegant, efficient, and user-centric software solutions." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sheddysilicon.netlify.app" />
+    <meta property="og:image" content="images/profile.jpeg" />
+    <title>Sheddysilicon</title>
 
-    <script src="https://cdn.tailwindcss.com" defer></script>
-    <link rel="icon" type="image/png" sizes="32x32" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyofyNYiwBsJ7aX9NkStztx-xi-1tMAs8EAA&s">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-          integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
-          crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/sheddy.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
 </head>
 
-<body data-theme="dark" class="relative">
-    <!-- Loading Overlay -->
-    <div class="loading-overlay" id="loadingOverlay">
-        <div class="loading-spinner"></div>
+<body>
+    <!-- Pixel cat -->
+    <div class="px-cat" aria-hidden="true">
+        <svg viewBox="0 0 16 16">
+            <g fill="currentColor">
+                <rect x="4" y="1" width="1" height="2" />
+                <rect x="8" y="1" width="1" height="2" />
+                <rect x="3" y="2" width="7" height="1" />
+                <rect x="2" y="3" width="9" height="4" />
+                <rect x="3" y="7" width="7" height="5" />
+                <rect x="11" y="6" width="1" height="3" />
+                <rect x="12" y="8" width="1" height="2" />
+                <rect x="10" y="9" width="2" height="1" />
+                <rect x="4" y="12" width="2" height="1" />
+                <rect x="7" y="12" width="2" height="1" />
+            </g>
+            <g fill="var(--bg)">
+                <rect x="4" y="4" width="1" height="1" />
+                <rect x="7" y="4" width="1" height="1" />
+            </g>
+        </svg>
     </div>
 
-    <!-- Scroll Progress Indicator -->
-    <div class="scroll-indicator">
-        <div class="scroll-progress" id="scrollProgress"></div>
-    </div>
-
-    <!-- Animated Background -->
-    <div class="animated-bg">
-    </div>
-
-    <!-- Floating Images Background -->
-    <div class="floating-images" id="floatingImages"></div>
-
-   <!-- Enhanced Navbar -->
-<nav class="navbar glass-intense" id="navbar">
-    <div class="flex items-center gap-6 navbar-content">
-        <!-- Logo -->
-        <a href="index.html" class="nav-item">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyofyNYiwBsJ7aX9NkStztx-xi-1tMAs8EAA&s" 
-                 alt="Logo" 
-                 loading="lazy"
-                 class="w-12 h-12 rounded-full border-2 border-primary transition-all duration-300 hover:scale-110">
-        </a>
-        
-        <!-- Hamburger Menu Toggle -->
-        <button class="hamburger" id="hamburger">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <!-- Navigation Menu -->
-        <div class="nav-menu" id="navMenu">
-            <!-- Navigation Items -->
-            <a href="index.html" class="nav-item active">
-                <i class="fas fa-home"></i>
-                <span>Home</span>
-            </a>
-            
-            <a href="about.html" class="nav-item">
-                <i class="fas fa-user"></i>
-                <span>About</span>
-            </a>
-            
-            <a href="setup.html" class="nav-item">
-                <i class="fas fa-desktop"></i>
-                <span>Setup</span>
-            </a>
-            
-            <a href="roadmap.html" class="nav-item">
-                <i class="fas fa-route"></i>
-                <span>Roadmap</span>
-            </a>
-            
-            <!-- Enhanced Audio Player -->
-            <div class="audio-player">
-                <button class="play-btn" id="playBtn">
-                    <i class="fas fa-play"></i>
-                </button>
-                <div class="audio-info">
-                    <div class="audio-title">My Journey</div>
-                    <div class="audio-progress">
-                        <div class="audio-progress-bar" id="progressBar"></div>
+    <div class="page-frame">
+        <!-- ============ Header ============ -->
+        <header class="site-head">
+            <div class="head-left">
+                <div class="avatar-frame">
+                    <img src="assets/laptop-neon-for-card-background-removed.webp" alt="Shadrack" width="90" height="90" />
+                </div>
+                <div class="head-meta">
+                    <span class="flag" role="img" aria-label="Tanzania"></span>
+                    <div>
+                        <h1 class="head-name">Sheddysilicon</h1>
+                        <span class="head-tagline">computer engineer • developer • creator</span>
                     </div>
                 </div>
             </div>
-            
-            <!-- Enhanced Theme Toggle -->
-            <button class="nav-item theme-toggle" id="themeToggle">
-                <i class="fas fa-sun"></i>
-                <span>Theme</span>
-            </button>
-        </div>
-    </div>
-</nav>
 
-<!-- Hidden Audio Element -->
-<audio id="audio" preload="none">
-    <source src="/audio/Beyond_the_Bullet_Points__Unpacking_a_Young_Technologist_s_Self-Driven_Journey_from_Tanzania_to_Tech.m4a" type="audio/mpeg">
-    Your browser does not support the audio element.
-</audio>
+            <div class="head-actions">
+                <div class="head-tools">
+                    <button class="icon-btn" id="musicBtn" aria-label="Play background music">
+                        <img class="icon-sound-off" src="assets/icons/flaticon/sound-off.png" alt="" />
+                        <img class="icon-sound-on" src="assets/icons/flaticon/sound-on.png" alt="" />
+                    </button>
+                    <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+                        <img class="icon-theme-dark" src="assets/icons/flaticon/theme-dark.png" alt="" />
+                        <img class="icon-theme-light" src="assets/icons/flaticon/theme-light.png" alt="" />
+                    </button>
+                </div>
 
-    <!-- Main Content -->
-    <main class="min-h-screen flex items-center justify-center pt-32 pb-16 px-4">
-        <div class="hero-content glass max-w-6xl w-full rounded-3xl">
-            <!-- Hero Title with Animation -->
-            <h1 class="hero-title">Sheddy Silicon</h1>
-            
-            <!-- Hero Subtitle -->
-            <h2 class="hero-subtitle">Software Engineer</h2>
-            
-            <!-- Keywords -->
-            <div class="hero-keywords">
-                <span class="keyword">Creating.</span>
-                <span class="keyword">Focusing.</span>
-                <span class="keyword">Dreaming.</span>
+                <div class="follow-wrap">
+                    <span class="follow-label">follow me</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 4c6 1 11 5 12 13" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 14l3 4 4-2" />
+                    </svg>
+                </div>
+
+                <div class="head-socials">
+                    <a class="social-btn" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" /></svg>
+                    </a>
+                </div>
             </div>
-            
-            <!-- Hero Description -->
-            <p class="hero-description">
-                Crafting elegant, efficient, and user centric software & Data solutions.
+        </header>
+
+        <!-- ============ Nav ============ -->
+        <nav class="nav-row" aria-label="Main navigation">
+            <a href="index.html" class="nav-link active">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="blog.html" class="nav-link">Blog</a>
+            <a href="poetry.html" class="nav-link">Poetry</a>
+            <a href="setup.html" class="nav-link">Setup</a>
+            <a href="roadmap.html" class="nav-link">Roadmap</a>
+        </nav>
+
+        <div class="sep"></div>
+
+        <!-- ============ Intro ============ -->
+        <section class="intro reveal">
+            <span class="intro-lead">I build intelligent systems and the interfaces around them.</span>
+            <p>
+                hello i&rsquo;m
+                <strong>shadrack timothy john</strong>, i am a ferocious <strong>ai - ml</strong> and
+                <strong>software engineer</strong> from tanzania, doing web
+                applications development, desktop applications, machine learning,
+                retrieval-augmented generation, models fine-tuning and building systems around
+                frontier ai models. i didn&rsquo;t grow up with a computer in my room until my
+                lovely grandmother in heaven bought me my first laptop (second-hand old elitebook)
+                when i joined college. i&rsquo;ve built this journey fueled by tiring, long nights,
+                insatiable curiosity, and a genuine love for understanding how things work and
+                connected since i was a young boy. i&rsquo;m obsessed with karpathy, ilya, lecun,
+                andrew ng, bengio, radford, ian goodfellow, alex krizhevsky, georgi gerganov.
             </p>
+        </section>
 
-            <!-- Action Buttons -->
-            <div class="flex flex-col sm:flex-row gap-6 justify-center mb-8">
-                <a href="#contact" class="btn btn-primary">
-                    <span>Let's Connect</span>
-                    <i class="fas fa-arrow-right"></i>
-                </a>
-                <a href="mailto:mwalyangashadrack@gmail.com" class="btn btn-secondary">
-                    <span>Send Email</span>
-                    <i class="fas fa-envelope"></i>
+        <div class="sep"></div>
+
+        <!-- ============ How I Work ============ -->
+        <h2 class="section-title" id="how-i-work">How I Work</h2>
+        <div class="sep"></div>
+
+        <div class="content reveal">
+            <div class="step-flow">
+                <span class="btn btn-ghost">discover</span>
+                <span class="step-arrow">&rarr;</span>
+                <span class="btn btn-ghost">architect</span>
+                <span class="step-arrow">&rarr;</span>
+                <span class="btn btn-ghost">build</span>
+                <span class="step-arrow">&rarr;</span>
+                <span class="btn btn-ghost">refine</span>
+            </div>
+            <p>
+                i work in four steps: discover, architect, build and refine. the last one has a
+                simple test: the site is finished when there is nothing left to take away without
+                changing what it is. i keep six principles. the first: interfaces are made of
+                decisions, and the smallest ones decide whether the work feels considered or
+                accidental.
+            </p>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Experience ============ -->
+        <h2 class="section-title" id="experience">Professional Experience</h2>
+        <div class="sep"></div>
+
+        <div class="exp-list reveal">
+            <div class="exp-row">
+                <div class="exp-left">
+                    <div class="exp-logo logo-cell"><img src="images/azampay-logo.jpg" alt="Azampay logo" loading="lazy" /></div>
+                    <div class="exp-info">
+                        <h3 class="exp-title"><a href="roadmap.html">Azampay</a></h3>
+                        <p class="exp-role">Software Engineering Intern</p>
+                    </div>
+                </div>
+                <div class="exp-side">Internship</div>
+                <div class="hand-note" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                        <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+                    </svg>
+                    <span class="hand-text"><span>learning</span><span>in public</span></span>
+                </div>
+            </div>
+
+            <div class="exp-row">
+                <div class="exp-left">
+                    <div class="exp-logo logo-cell"><img src="images/amecore-logo.png" alt="Amecore logo" loading="lazy" /></div>
+                    <div class="exp-info">
+                        <h3 class="exp-title">Amecore</h3>
+                        <p class="exp-role">Engineering Intern</p>
+                    </div>
+                </div>
+                <div class="exp-side">Internship</div>
+            </div>
+
+            <div class="exp-row">
+                <div class="exp-left">
+                    <div class="exp-logo logo-cell"><img src="assets/ict.png" alt="ICTPack logo" loading="lazy" /></div>
+                    <div class="exp-info">
+                        <h3 class="exp-title"><a href="https://ictpack.com/" target="_blank" rel="noopener noreferrer">ICTPack</a></h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-row">
+                <div class="exp-left">
+                    <div class="exp-logo logo-cell"><img src="assets/antera.png" alt="antera logo" loading="lazy" /></div>
+                    <div class="exp-info">
+                        <h3 class="exp-title"><a href="https://antera.co.tz" target="_blank" rel="noopener noreferrer">antera</a></h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-row">
+                <div class="exp-left">
+                    <div class="exp-logo logo-cell"><img src="assets/toppai-logo.png" alt="Toppa AI logo" loading="lazy" /></div>
+                    <div class="exp-info">
+                        <h3 class="exp-title"><a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">Toppa AI</a></h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="exp-row">
+                <div class="exp-left">
+                    <div class="exp-logo logo-cell"><img src="assets/papo-icon-512.png" alt="PapoApp logo" loading="lazy" /></div>
+                    <div class="exp-info">
+                        <h3 class="exp-title"><a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">PapoApp</a></h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Contributions ============ -->
+        <h2 class="section-title">Technical Contributions</h2>
+        <div class="sep"></div>
+
+        <div class="content reveal">
+            <p>
+                <strong>At Azampay,</strong> I worked on real-world APIs and learned how to scale
+                complex systems under pressure. I collaborated within a team, took part in code
+                reviews, and contributed to live products used by real customers.
+            </p>
+            <p>
+                <strong>I also work across data and hardware.</strong> I build with Python and
+                its data stack (Pandas, NumPy, Matplotlib, scikit-learn, PyTorch), design IoT
+                systems, and enjoy going from a sketch to a shipped interface. I believe good
+                engineering is about solving real problems and making digital experiences feel
+                smooth, fast, and genuinely useful.
+            </p>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Skills ============ -->
+        <h2 class="section-title" id="skills">Skills</h2>
+        <div class="sep"></div>
+
+        <div class="skills-list reveal">
+            <div class="skill-group">
+                <h3>Languages &amp; Core <span class="count">8</span></h3>
+                <div class="skill-logos">
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Python</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Ruby</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>JavaScript</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>TypeScript</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Bash</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>HTML5</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>CSS3</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>FastAPI</span></div>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h3>Frameworks &amp; Tools <span class="count">4</span></h3>
+                <div class="skill-logos">
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>React</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Next.js</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Vite</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Tailwind CSS</span></div>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h3>AI &amp; Data <span class="count">6</span></h3>
+                <div class="skill-logos">
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>PyTorch</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>TensorFlow</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>scikit-learn</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>OpenCV</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Hugging Face</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Anaconda</span></div>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h3>Cloud &amp; DevOps <span class="count">13</span></h3>
+                <div class="skill-logos">
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Docker</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Kubernetes</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Git</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>GitHub</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Linux</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>PostgreSQL</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>MySQL</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>SQLite</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Supabase</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Vercel</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Google Cloud</span></div>
+                    <div class="skill-logo"><img src="assets/icons/google-cloud-run.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Cloud Run</span></div>
+                    <div class="skill-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Netlify</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ GitHub ============ -->
+        <h2 class="section-title" id="github">GitHub Contributions <span class="sub">@zuck30</span></h2>
+        <div class="sep"></div>
+
+        <a class="gh-card reveal" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">
+            <div class="gh-left">
+                <div class="gh-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+                </div>
+                <div>
+                    <div class="gh-name">github.com/zuck30</div>
+                    <div class="gh-desc">Open source, experiments and everything in between.</div>
+                    <div class="gh-dots" aria-hidden="true">
+                        <span></span><span></span><span class="on"></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span><span class="on"></span><span></span><span></span><span class="on"></span><span></span>
+                        <span></span><span class="on"></span><span></span><span></span><span class="on"></span><span></span><span></span><span class="on bright"></span><span></span><span></span><span class="on"></span><span></span><span></span><span></span>
+                        <span class="on"></span><span></span><span></span><span class="on"></span><span></span><span></span><span class="on"></span><span></span><span class="on"></span><span></span><span></span><span class="on"></span><span></span><span class="on"></span>
+                    </div>
+                </div>
+            </div>
+            <span class="gh-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M7 7h10v10" /></svg>
+            </span>
+        </a>
+
+        <div class="stats-imgs reveal">
+            <a href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">
+                <img src="https://github-stats-extended.vercel.app/api?username=zuck30&amp;show_icons=true&amp;theme=radical&amp;hide=stars,contribs&amp;card_width=500&amp;line_height=30" alt="zuck30's GitHub stats" loading="lazy" />
+            </a>
+            <a href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">
+                <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&amp;layout=compact&amp;theme=radical&amp;card_width=500" alt="top languages used by zuck30" loading="lazy" />
+            </a>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Stack ============ -->
+        <h2 class="section-title">Stack I use</h2>
+        <div class="sep"></div>
+
+        <div class="content reveal" style="padding-bottom: 0;">
+            <p>Technologies I work with to build products that solve real problems.</p>
+        </div>
+
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>JavaScript</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>TypeScript</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Python</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>React.js</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Node.js</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Express.js</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Tailwind CSS</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>HTML5</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>CSS3</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>PHP</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>MySQL</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>MongoDB</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>PyTorch</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Pandas</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Git</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>GitHub</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Docker</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Linux</span></div>
+                <div class="tech"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="" loading="lazy" onerror="this.style.visibility='hidden'" /><span>Figma</span></div>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Ongoing Projects ============ -->
+        <h2 class="section-title" id="projects">Ongoing Projects</h2>
+        <div class="sep"></div>
+
+        <div class="table-wrap reveal">
+            <table class="data-table">
+                <thead>
+                    <tr><th>Project</th><th>What it is</th><th>Link</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Toppa AI</strong></td>
+                        <td>An AI career workspace for Tanzanian professionals: ATS-ready CVs, job tailoring, fit checks, and clean PDF exports.</td>
+                        <td><a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai.co.tz</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mjumbe</strong></td>
+                        <td>The AI teammate for customer relationships.</td>
+                        <td><a href="https://mjumbe.vercel.app" target="_blank" rel="noopener noreferrer">mjumbe.vercel.app</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>PapoApp</strong></td>
+                        <td>Short Swahili drama episodes streamed daily, first 15 episodes free.</td>
+                        <td><a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">papoapp.netlify.app</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <figure class="pull-figure reveal">
+            <img src="assets/tanlo.webp" alt="Tanlo, an ongoing mobile app" loading="lazy" />
+            <figcaption>tanlo, an ongoing mobile app.</figcaption>
+        </figure>
+
+        <div class="sep"></div>
+
+        <!-- ============ Explore ============ -->
+        <h2 class="section-title">Explore This Site</h2>
+        <div class="sep"></div>
+
+        <div class="projects">
+            <div class="project reveal">
+                <a href="about.html">
+                    <div class="project-thumb">
+                        <div class="project-thumb-inner">
+                            <span class="project-label">Profile</span>
+                            <img src="assets/laptop-neon-for-card-background-removed.webp" alt="Neon laptop" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-name">About Me</span>
+                        <span class="badge-live">Live</span>
+                    </div>
+                    <p class="project-desc">My journey into tech, what I care about, and the way I approach building software.</p>
+                    <span class="project-link">View Page
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" /></svg>
+                    </span>
                 </a>
             </div>
 
-            <!-- Social Links -->
-            <div class="social-links">
-                <a href="https://www.instagram.com/sheddysilicon/" target="_blank" class="social-link" aria-label="Instagram">
-                    <i class="fab fa-instagram"></i>
+            <div class="project reveal">
+                <a href="setup.html">
+                    <div class="project-thumb">
+                        <div class="project-thumb-inner">
+                            <span class="project-label">Workspace</span>
+                            <img src="images/MacBook_Pro_14-inch_M4_chip_Silv.png" alt="My workspace setup" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-name">My Setup</span>
+                        <span class="badge-live">Live</span>
+                    </div>
+                    <p class="project-desc">The tools, gadgets and small things that power my daily work and creative flow.</p>
+                    <span class="project-link">View Page
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" /></svg>
+                    </span>
                 </a>
-                <a href="https://wa.me/255625534921?text=Hello%20Sheddy%2C%20I%20just%20visited%20your%20site!" target="_blank" class="social-link" aria-label="WhatsApp">
-                    <i class="fab fa-whatsapp"></i>
+            </div>
+
+            <div class="project reveal">
+                <a href="roadmap.html">
+                    <div class="project-thumb">
+                        <div class="project-thumb-inner">
+                            <span class="project-label">Journey</span>
+                            <img src="assets/building-a-software.webp" alt="Building software" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-name">Learning Roadmap</span>
+                        <span class="badge-live">Live</span>
+                    </div>
+                    <p class="project-desc">A visual journey through my skills, current focus areas, and what comes next.</p>
+                    <span class="project-link">View Page
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" /></svg>
+                    </span>
                 </a>
-                <a href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" class="social-link" aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/zuck30" target="_blank" class="social-link" aria-label="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="#" target="_blank" class="social-link" aria-label="YouTube">
-                    <i class="fab fa-youtube"></i>
+            </div>
+
+            <div class="project reveal">
+                <a href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">
+                    <div class="project-thumb">
+                        <div class="project-thumb-inner">
+                            <span class="project-label">Code</span>
+                            <img src="images/open-source.jpg" alt="Open source" loading="lazy" />
+                        </div>
+                    </div>
+                    <div class="project-meta">
+                        <span class="project-name">Open Source</span>
+                        <span class="badge-live">GitHub</span>
+                    </div>
+                    <p class="project-desc">Experiments, side projects and contributions, collected in one place.</p>
+                    <span class="project-link">View Projects
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" /></svg>
+                    </span>
                 </a>
             </div>
         </div>
-    </main>
 
-    <!-- Enhanced Footer -->
-    <footer class="footer">
-        <div class="text-center space-y-4">
-            <p class="text-lg font-semibold tracking-wider">Stay Curious & Keep Building</p>
-            <p class="text-sm text-muted">© 2026 Sheddy. All rights reserved.</p>
-            <div class="flex justify-center items-center gap-6 text-xs mt-4">
-                <a href="#" class="hover:text-primary transition-colors duration-300">Privacy Policy</a>
-                <span class="text-muted">•</span>
-                <a href="#" class="hover:text-primary transition-colors duration-300">Terms of Service</a>
-                <span class="text-muted">•</span>
-                <a href="#" class="hover:text-primary transition-colors duration-300">Contact</a>
+        <div class="sep"></div>
+
+        <!-- ============ Showcase ============ -->
+        <h2 class="section-title" id="showcase">Projects &amp; Showcase</h2>
+        <div class="sep"></div>
+
+        <div class="gallery reveal">
+            <div class="gallery-group">
+                <h3 class="gallery-title">My Learning Framework</h3>
+                <p class="gallery-desc">I&rsquo;m a self taught software engineer, I watch tons of youtube or pirated tutorials and practise, practise to build new skills.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/laptop.webp" alt="My Learning Framework" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Building Software</h3>
+                <p class="gallery-desc">I love to craft, build, develop fast software and clean, with unique taste interfaces that actually work. This is how I love to approach software development.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/building-a-software.webp" alt="Building Software" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">AI Mind Map : Tanzania</h3>
+                <p class="gallery-desc">This is artificial intelligence mind map in Tanzania that I created.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/mind-map-0.webp" alt="AI Mind Map : Tanzania" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Implementing Data &amp; AI in Tanzania</h3>
+                <p class="gallery-desc">An ode to implementing data and AI solutions in Tanzania.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/mind-map-1.webp" alt="Implementing Data &amp; AI in Tanzania" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Rubber Duck Debugging</h3>
+                <p class="gallery-desc">This is my rubber duck for rubber duck debugging.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/duck-photorom.webp" alt="Rubber Duck Debugging" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Malaika : My AI Companion</h3>
+                <p class="gallery-desc">See Malaika, my AI companion.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/malaika.webp" alt="Malaika : My AI Companion" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Swahili-GPT</h3>
+                <p class="gallery-desc">A Swahili language model I pre-trained from scratch.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/swahili.webp" alt="Swahili-GPT" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">SWAHIBA</h3>
+                <p class="gallery-desc">We&rsquo;re bootstrapping Swahili-LM with DeepSeek API by wrapping with prompt engineering tuned for Tanzanian context.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/swahiba.webp" alt="SWAHIBA" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Bruno : Chat Agents Component Library</h3>
+                <p class="gallery-desc">If you wanna build chat agents, you don&rsquo;t need to start from scratch. Try Bruno and re-use the component in your app.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/bruno-photoroom.webp" alt="Bruno : Chat Agents Component Library" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Smarbo Digital</h3>
+                <p class="gallery-desc">Shadrackovsky is also a co-creator of Smarbo Digital : a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard. Know who&rsquo;s coming.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/smarbo-digital-5.webp" alt="Smarbo Digital" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">macOS Tahoe 26</h3>
+                <p class="gallery-desc">macOS Tahoe 26 is my favorite OS. The hardware integration is genuinely absurd.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/mac-os.webp" alt="macOS Tahoe 26" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Garuda Linux Dragonized Gaming Edition</h3>
+                <p class="gallery-desc">Garuda Linux Dragonized Gaming Edition is my first favorite Linux distro. I use Arch by the way. The aggressive performance tuning is unmatched, instant access to any software that I want, and Btrfs has saved me from a lot of trouble.</p>
+                <div class="gallery-imgs">
+                    <img src="assets/garuda.webp" alt="Garuda Linux Dragonized Gaming Edition" loading="lazy" />
+                    <img src="assets/garuda-1.webp" alt="Garuda Linux Dragonized Gaming Edition" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Kubuntu</h3>
+                <p class="gallery-desc">Kubuntu is my second favorite Linux distro. It just works with KDE.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/kubuntu.webp" alt="Kubuntu" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Favorite Country Artists</h3>
+                <div class="gallery-imgs">
+                    <img src="assets/chris-stapleton.webp" alt="Favorite Country Artists" loading="lazy" />
+                    <img src="assets/morgan-wallen.webp" alt="Favorite Country Artists" loading="lazy" />
+                    <img src="assets/luke-combs.webp" alt="Favorite Country Artists" loading="lazy" />
+                    <img src="assets/jackson-dean.webp" alt="Favorite Country Artists" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Cepter Cosmo TKL : First Favorite Keyboard</h3>
+                <div class="gallery-imgs">
+                    <img src="assets/cosmo-1.webp" alt="Cepter Cosmo TKL : First Favorite Keyboard" loading="lazy" />
+                    <img src="assets/cosmo-2.webp" alt="Cepter Cosmo TKL : First Favorite Keyboard" loading="lazy" />
+                    <img src="assets/cosmo-3.webp" alt="Cepter Cosmo TKL : First Favorite Keyboard" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Logitech G213 Prodigy : Second Favorite Keyboard</h3>
+                <div class="gallery-imgs">
+                    <img src="assets/g213-gallery-1-nb.webp" alt="Logitech G213 Prodigy : Second Favorite Keyboard" loading="lazy" />
+                    <img src="assets/g213-gallery-2-nb.webp" alt="Logitech G213 Prodigy : Second Favorite Keyboard" loading="lazy" />
+                    <img src="assets/g213-gallery-3-nb.webp" alt="Logitech G213 Prodigy : Second Favorite Keyboard" loading="lazy" />
+                    <img src="assets/g213-gallery-4-nb.webp" alt="Logitech G213 Prodigy : Second Favorite Keyboard" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Epomaker x Aula F75 : Third Favorite Keyboard</h3>
+                <div class="gallery-imgs">
+                    <img src="assets/IMG-1.webp" alt="Epomaker x Aula F75 : Third Favorite Keyboard" loading="lazy" />
+                    <img src="assets/IMG-2.webp" alt="Epomaker x Aula F75 : Third Favorite Keyboard" loading="lazy" />
+                    <img src="assets/IMG-3.webp" alt="Epomaker x Aula F75 : Third Favorite Keyboard" loading="lazy" />
+                    <img src="assets/IMG-4.webp" alt="Epomaker x Aula F75 : Third Favorite Keyboard" loading="lazy" />
+                    <img src="assets/IMG-5.webp" alt="Epomaker x Aula F75 : Third Favorite Keyboard" loading="lazy" />
+                    <img src="assets/IMG-6.webp" alt="Epomaker x Aula F75 : Third Favorite Keyboard" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">antera : My Business</h3>
+                <div class="gallery-imgs">
+                    <img src="assets/tech-showcase-photoroom.webp" alt="antera : My Business" loading="lazy" />
+                    <img src="assets/antera.webp" alt="antera : My Business" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Toppa AI</h3>
+                <p class="gallery-desc">Toppa AI is the AI career workspace for Tanzanian professionals. It pairs a guided CV builder and 250+ professional LaTeX templates with AI writing help, cover letter generation, skill-gap analysis, FitCheck job recommendations and a bilingual career assistant, Kenja, built mobile first for low-bandwidth users. Live at www.toppai.co.tz. Every CV and cover letter comes out as a real, properly typeset PDF. <a href="https://www.toppai.co.tz/" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></p>
+                <div class="gallery-imgs">
+                    <a href="https://www.toppai.co.tz/" target="_blank" rel="noopener noreferrer"><img src="assets/toppaiwindow.webp" alt="Toppa AI" loading="lazy" /></a>
+                    <a href="https://www.toppai.co.tz/" target="_blank" rel="noopener noreferrer"><img src="assets/mockup.webp" alt="Toppa AI" loading="lazy" /></a>
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Nest Studio</h3>
+                <p class="gallery-desc">Nest Studio is a team of customer service agents who manage inbound and outbound calls in a central location or remotely. <a href="https://neststudio.netlify.app" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></p>
+                <div class="gallery-imgs single">
+                    <a href="https://neststudio.netlify.app" target="_blank" rel="noopener noreferrer"><img src="assets/nest-0.webp" alt="Nest Studio" loading="lazy" /></a>
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">PimaFarm</h3>
+                <p class="gallery-desc">PimaFarm is a smart farming platform. Think of PimaFarm like a helper that watches your farm for you. It sees how your tractors and machines are working, and tells you simple things you can do to make things better.</p>
+                <div class="gallery-imgs single">
+                    <img src="assets/pima.webp" alt="PimaFarm" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">DanDaDan : Anime Recommendation Engine</h3>
+                <p class="gallery-desc">A cinematic, single-page anime recommendation engine. Type your mood, thoughts, or previous anime and the engine recommends an anime for you. <a href="https://animedandadan.vercel.app" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></p>
+                <div class="gallery-imgs single">
+                    <a href="https://animedandadan.vercel.app" target="_blank" rel="noopener noreferrer"><img src="assets/dan-1.webp" alt="DanDaDan : Anime Recommendation Engine" loading="lazy" /></a>
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Ramani</h3>
+                <p class="gallery-desc">Ramani is a map of the good web UIs worth stealing from, tools worth keeping. <a href="https://zuck30.github.io/ramani/" target="_blank" rel="noopener noreferrer">Visit &rarr;</a></p>
+                <div class="gallery-imgs single">
+                    <a href="https://zuck30.github.io/ramani/" target="_blank" rel="noopener noreferrer"><img src="assets/ramani-shot-1.webp" alt="Ramani" loading="lazy" /></a>
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Coffee &amp; Chess</h3>
+                <p class="gallery-desc">Shadrackovsky loves coffee and chess.</p>
+                <div class="gallery-imgs">
+                    <img src="assets/mug.webp" alt="Coffee &amp; Chess" loading="lazy" />
+                    <img src="images/chessboard.webp" alt="Coffee &amp; Chess" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Chinese AI Tools I Use</h3>
+                <div class="gallery-imgs">
+                    <img src="assets/qwen.webp" alt="Chinese AI Tools I Use" loading="lazy" />
+                    <img src="assets/opencode.webp" alt="Chinese AI Tools I Use" loading="lazy" />
+                    <img src="assets/kilo.webp" alt="Chinese AI Tools I Use" loading="lazy" />
+                    <img src="assets/mimo.webp" alt="Chinese AI Tools I Use" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Black Sand Adventures</h3>
+                <div class="gallery-imgs single">
+                    <img src="assets/blacksand.webp" alt="Black Sand Adventures" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Desk Setup</h3>
+                <div class="gallery-imgs">
+                    <img src="assets/setup.webp" alt="Desk Setup" loading="lazy" />
+                    <img src="assets/mac-1.webp" alt="Desk Setup" loading="lazy" />
+                    <img src="assets/mac-3.webp" alt="Desk Setup" loading="lazy" />
+                </div>
+            </div>
+            <div class="gallery-group">
+                <h3 class="gallery-title">Desk Setup Gadgets</h3>
+                <div class="gadgets-grid">
+                    <div class="gadget">
+                        <img src="images/MacBook_Pro_14-inch_M4_chip_Silv.webp" alt="M3 MacBook Pro" loading="lazy" />
+                        <span class="gadget-name">M3 MacBook Pro</span>
+                        <span class="gadget-sub">14&Prime; &middot; 1TB</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="images/lymax-l1-plus-led-monitor.webp" alt="Monitor Lightbar" loading="lazy" />
+                        <span class="gadget-name">Monitor Lightbar</span>
+                        <span class="gadget-sub">Lymax L1 Plus</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="images/vaydeer.webp" alt="Vertical Stand" loading="lazy" />
+                        <span class="gadget-name">Vertical Stand</span>
+                        <span class="gadget-sub">Vaydeer Dock</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="images/360_stand.webp" alt="360&amp;deg; Stand" loading="lazy" />
+                        <span class="gadget-name">360&deg; Stand</span>
+                        <span class="gadget-sub">Multi-angle</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="images/glasses.webp" alt="Anti-Blue Ray" loading="lazy" />
+                        <span class="gadget-name">Anti-Blue Ray</span>
+                        <span class="gadget-sub">Eye Protection</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="images/lenovo.webp" alt="Neckband" loading="lazy" />
+                        <span class="gadget-name">Neckband</span>
+                        <span class="gadget-sub">Lenovo HE05X</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="images/chessboard.webp" alt="Chessboard" loading="lazy" />
+                        <span class="gadget-name">Chessboard</span>
+                        <span class="gadget-sub">Focus &amp; Strategic Breaks</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="images/microfiber.webp" alt="Microfiber" loading="lazy" />
+                        <span class="gadget-name">Microfiber</span>
+                        <span class="gadget-sub">Screen Cleaning</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="images/mesh_holder.webp" alt="Desk Organizer" loading="lazy" />
+                        <span class="gadget-name">Desk Organizer</span>
+                        <span class="gadget-sub">Mesh Holder</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="https://resource.logitechg.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_2.0/d_transparent.gif/content/dam/gaming/en/non-braid/g213-finch/g213-gallery-1-nb.png?v=1" alt="Logitech G213" loading="lazy" />
+                        <span class="gadget-name">Logitech G213</span>
+                        <span class="gadget-sub">Keyboard</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="https://image.rakuten.co.jp/koorui-japan/cabinet/10614646/imgrc0088998953.jpg" alt="34&amp;Prime; Curved" loading="lazy" />
+                        <span class="gadget-name">34&Prime; Curved</span>
+                        <span class="gadget-sub">UHD Monitor</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="https://www.arkergonomics.com/cdn/shop/products/desk-shelf-155385.jpg?v=1693121152&amp;width=300" alt="Wooden Shelf" loading="lazy" />
+                        <span class="gadget-name">Wooden Shelf</span>
+                        <span class="gadget-sub">Desk Shelf</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8XfMXN1tUb47sU8DFV16mj_OVt2DvnWyPwA&amp;s" alt="The Broken Wings" loading="lazy" />
+                        <span class="gadget-name">The Broken Wings</span>
+                        <span class="gadget-sub">Kahlil Gibran</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="https://www.penguin.co.uk/_next/image?url=https%3A%2F%2Fcdn.penguin.co.uk%2Fdam-assets%2Fbooks%2F9780099477778%2F9780099477778-jacket-large.jpg&amp;w=819&amp;q=100" alt="Island" loading="lazy" />
+                        <span class="gadget-name">Island</span>
+                        <span class="gadget-sub">Aldous Huxley</span>
+                    </div>
+                    <div class="gadget">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj2Sfss75O_Zs1valWdqkI3LNwp1MC-O02w&amp;s" alt="Rubber Duck" loading="lazy" />
+                        <span class="gadget-name">Rubber Duck</span>
+                        <span class="gadget-sub">Debugging</span>
+                    </div>
+                </div>
+            </div>
+            <div class="btn-row" style="padding: 14px 0 0;">
+                <a class="btn btn-ghost" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">View all on GitHub &rarr;</a>
             </div>
         </div>
-    </footer>
+
+        <div class="sep"></div>
+
+        <!-- ============ Learning & Goals ============ -->
+        <h2 class="section-title" id="roadmap">Learning Journey &amp; Goals <span class="sub">2026</span></h2>
+        <div class="sep"></div>
+
+        <div class="table-wrap reveal">
+            <table class="data-table">
+                <thead>
+                    <tr><th>Field</th><th>What I&rsquo;m mastering right now</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>GenAI &amp; LLMs</strong></td><td>fine-tuning (LoRA/QLoRA), RAG systems, Chroma vector DB, Hugging Face</td></tr>
+                    <tr><td><strong>Python &amp; Data</strong></td><td>FastAPI, pandas, NumPy, PyTorch, AI models and large dataset trainings</td></tr>
+                    <tr><td><strong>Data Engineering</strong></td><td>SQL, data cleaning, pipelining, API integration</td></tr>
+                    <tr><td><strong>Cloud &amp; DevOps</strong></td><td>Docker, Kubernetes, Git</td></tr>
+                    <tr><td><strong>Frontend</strong></td><td>React, Next.js, Vite, Tailwind CSS, shadcn/ui</td></tr>
+                    <tr><td><strong>Backend</strong></td><td>Supabase, Django</td></tr>
+                    <tr><td><strong>Desktop Applications</strong></td><td>Tauri, PyQt, Tkinter, Rust</td></tr>
+                    <tr><td><strong>Computational Finance</strong></td><td>quantitative modeling, algorithmic trading, risk analysis, portfolio optimization</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="goals-card reveal">
+            <div>
+                <div class="goal-heading">Currently Learning</div>
+                <ul class="goal-list">
+                    <li>DevOps: Docker and Kubernetes</li>
+                    <li>System design &amp; scalable APIs</li>
+                    <li>Applied machine learning</li>
+                </ul>
+            </div>
+            <div>
+                <div class="goal-heading">2026 Goals</div>
+                <ul class="goal-list">
+                    <li>Build and launch my own SaaS platform</li>
+                    <li>Contribute to open source projects</li>
+                    <li>Master cloud architecture</li>
+                    <li>Share what I build through writing</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Personality ============ -->
+        <h2 class="section-title" id="personality">Personality, Culture &amp; Creative Workflow</h2>
+        <div class="sep"></div>
+
+        <div class="content reveal">
+            <p>
+                I&rsquo;m shadrackovsky, calm, deliberate, and quietly obsessive. I think in
+                systems, I work in silence, and I let the work speak. I resonate very deeply with
+                Chinese culture in that: the discipline, the patience, the
+                <span lang="zh">书香</span> (sh&#363;xi&#257;ng) tradition of mastering your craft
+                before announcing it, and the idea of <span lang="zh">匠心</span>
+                (ji&agrave;ngx&#299;n), an artisan&rsquo;s heart, building things with full
+                attention and no shortcuts.
+            </p>
+            <p>
+                My creative workflow follows that spirit. I go wide to understand a system, then
+                go deep to make it reliable. I observe first, prototype fast, iterate
+                relentlessly, and polish until it feels right. I keep a small desk, a rubber duck,
+                a chessboard for strategic breaks, and long late-night sessions where ideas
+                compound quietly. <span lang="zh">巧者劳而智者忧</span>. Deep work over noise.
+                Finish over talk.
+            </p>
+            <p>
+                My editors: <strong>Neovim</strong>, dressed up with NvChad, and <strong>VS Code</strong>
+                right next to it. I use both. NvChad gives me Catppuccin colors on a glassy
+                transparent background, rounded floating windows, telescope fuzzy finding,
+                nvim-tree, treesitter highlighting, LSP and a dashboard that greets me every
+                launch. VS Code I keep for debuggers, notebooks, Jupyter and the extension-heavy
+                work. I live in both all day, so they have to be pretty and they have to be fast.
+            </p>
+        </div>
+
+        <figure class="pull-figure reveal">
+            <img src="assets/nvchad.webp" alt="My NvChad setup editing papo" loading="lazy" />
+            <figcaption>my nvchad setup, editing papo.</figcaption>
+        </figure>
+
+        <div class="content reveal">
+            <p>
+                And yes, I am genuinely obsessed with Chinese AI, Chinese models, Chinese tools
+                and Chinese open source. This is not a phase, it&rsquo;s a conviction:
+            </p>
+            <ul class="obsession-list">
+                <li><strong>DeepSeek (<span lang="zh">深度求索</span>)</strong>: my main API. Open weights, brutal efficiency, honest research. My Swahili-LM and Malaika are bootstrapped on it. DeepSeek-V3 and R1 proved that open source can stand at the frontier.</li>
+                <li><strong>Qwen (<span lang="zh">通义千问</span>)</strong>: the most complete open model family on the planet, and qwencode is my daily terminal coding agent.</li>
+                <li><strong>Xiaomi Mimo</strong>: small, sharp, free. Proof that focus beats bloat.</li>
+                <li><strong>Zhipu GLM, MiniMax, Yi, BGE embeddings, ChatGLM</strong>: the Chinese open-source ecosystem is where I keep finding models that respect my GPU and my wallet.</li>
+                <li><strong>Hugging Face Chinese orgs (OpenGVLab, OpenBMB, ModelScope)</strong>: open weights, open architecture reports, open philosophy.</li>
+            </ul>
+            <p style="margin-top: 14px;">
+                Why China? Because they ship. They publish the weights, publish the tech
+                reports, and undercut the closed labs. For a self-taught engineer in Tanzania
+                bootstrapping everything from scratch, Chinese open source AI is the great
+                equalizer. <span lang="zh">智者顺时而谋</span>. It let me pre-train
+                Swahili-GPT from scratch, fine-tune LoRA/QLoRA models, and build real systems
+                without permission or a big budget.
+            </p>
+            <p>
+                My stack of preference: <strong>DeepSeek models + opencode / qwen code / kilocode
+                / mimo code agents + Linux + MacBook</strong>. If there&rsquo;s a Chinese open-source
+                alternative for something, I&rsquo;m trying it first. <span lang="zh">「工欲善其事，必先利其器」</span>:
+                to do the work well, first sharpen the tools.
+            </p>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Contact ============ -->
+        <h2 class="section-title" id="contact">Contact</h2>
+        <div class="sep"></div>
+
+        <div class="content reveal">
+            <p>
+                Open for freelance contracts in AI/ML and web development, open-source AI
+                collaborations, and remote software engineering roles.
+            </p>
+        </div>
+
+        <div class="btn-row reveal">
+            <a class="btn btn-dark" href="profile/profile-7/shadrack-profile-sourcesanspro.pdf" download>
+                Download CV
+            </a>
+            <a class="btn btn-ghost" href="mailto:mwalyangashadrack@gmail.com">Email Me</a>
+            <a class="btn btn-ghost" href="mailto:sheldoncodesdaily@gmail.com">sheldoncodesdaily@gmail.com</a>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Callout ============ -->
+        <div class="callout reveal">
+            <p class="callout-note">If you&rsquo;ve read this far, maybe you&rsquo;d like to build something together.</p>
+            <div class="call-btn-wrap">
+                <a class="call-btn" href="tel:+25577414921">
+                    <span class="call-avatar"><img src="assets/laptop-neon-for-card-background-removed.webp" alt="" /></span>
+                    <span>Book a Free Call</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Connect ============ -->
+        <h2 class="section-title" id="connect">Let&rsquo;s connect</h2>
+        <div class="sep"></div>
+
+        <div class="connect reveal">
+            <p class="connect-note">Find me on these platforms</p>
+            <div class="connect-list">
+                <a class="connect-link" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+                    GitHub
+                </a>
+                <a class="connect-link" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" /></svg>
+                    Instagram
+                </a>
+                <a class="connect-link" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" /></svg>
+                    WhatsApp
+                </a>
+                <a class="connect-link" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg>
+                    LinkedIn
+                </a>
+                <a class="connect-link" href="mailto:mwalyangashadrack@gmail.com">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2" /><path stroke-linecap="round" stroke-linejoin="round" d="m3 6 9 7 9-7" /></svg>
+                    Mail
+                </a>
+                <a class="connect-link" href="https://x.com/sheddysilicon" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>
+                    X (Twitter)
+                </a>
+                <a class="connect-link" href="https://antera.co.tz" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path stroke-linecap="round" d="M3 12h18M12 3c2.5 2.5 4 6 4 9s-1.5 6.5-4 9c-2.5-2.5-4-6-4-9s1.5-6.5 4-9Z" /></svg>
+                    antera.co.tz
+                </a>
+                <a class="connect-link" href="https://antera.co.tz/blog" target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5a2.5 2.5 0 0 1-2.5 2.5H6.5A2.5 2.5 0 0 1 4 18.5v-13Z" /><path stroke-linecap="round" d="M8 7h8M8 11h8M8 15h5" /></svg>
+                    Blog
+                </a>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Footer ============ -->
+        <footer class="site-footer">
+            <span>&copy; 2026 Sheddy.</span>
+            <span class="foot-hand">stay curious</span>
+        </footer>
+    </div>
+
+    <audio id="audio" preload="none">
+        <source src="audio/Beyond_the_Bullet_Points__Unpacking_a_Young_Technologist_s_Self-Driven_Journey_from_Tanzania_to_Tech.m4a" type="audio/mp4" />
+        Your browser does not support the audio element.
+    </audio>
 
     <script src="script.js" defer></script>
 </body>

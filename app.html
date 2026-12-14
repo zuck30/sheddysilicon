@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="a record of the conversation about reelshort and flickreels." />
+    <meta name="author" content="Shadrack" />
+    <meta property="og:title" content="short-drama app notes | Sheddysilicon" />
+    <meta property="og:description" content="a record of the conversation about reelshort and flickreels." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sheddysilicon.netlify.app/app.html" />
+    <meta property="og:image" content="images/profile.jpeg" />
+    <title>short-drama app notes</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/sheddy.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="px-cat" aria-hidden="true">
+        <svg viewBox="0 0 16 16">
+            <g fill="currentColor">
+                <rect x="4" y="1" width="1" height="2" />
+                <rect x="8" y="1" width="1" height="2" />
+                <rect x="3" y="2" width="7" height="1" />
+                <rect x="2" y="3" width="9" height="4" />
+                <rect x="3" y="7" width="7" height="5" />
+                <rect x="11" y="6" width="1" height="3" />
+                <rect x="12" y="8" width="1" height="2" />
+                <rect x="10" y="9" width="2" height="1" />
+                <rect x="4" y="12" width="2" height="1" />
+                <rect x="7" y="12" width="2" height="1" />
+            </g>
+            <g fill="var(--bg)">
+                <rect x="4" y="4" width="1" height="1" />
+                <rect x="7" y="4" width="1" height="1" />
+            </g>
+        </svg>
+    </div>
+
+    <div class="page-frame">
+        <!-- ============ Header ============ -->
+        <header class="site-head">
+            <div class="head-left">
+                <div class="avatar-frame">
+                    <img src="assets/laptop-neon-for-card-background-removed.webp" alt="Shadrack" width="90" height="90" />
+                </div>
+                <div class="head-meta">
+                    <span class="flag" role="img" aria-label="Tanzania"></span>
+                    <div>
+                        <h1 class="head-name">Sheddysilicon</h1>
+                        <span class="head-tagline">computer engineer • developer • creator</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="head-actions">
+                <div class="head-tools">
+                    <button class="icon-btn" id="musicBtn" aria-label="Play background music">
+                        <img class="icon-sound-off" src="assets/icons/flaticon/sound-off.png" alt="" />
+                        <img class="icon-sound-on" src="assets/icons/flaticon/sound-on.png" alt="" />
+                    </button>
+                    <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+                        <img class="icon-theme-dark" src="assets/icons/flaticon/theme-dark.png" alt="" />
+                        <img class="icon-theme-light" src="assets/icons/flaticon/theme-light.png" alt="" />
+                    </button>
+                </div>
+
+                <div class="follow-wrap">
+                    <span class="follow-label">follow me</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 4c6 1 11 5 12 13" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 14l3 4 4-2" />
+                    </svg>
+                </div>
+
+                <div class="head-socials">
+                    <a class="social-btn" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" /></svg>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ============ Nav ============ -->
+                <nav class="nav-row" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="blog.html" class="nav-link">Blog</a>
+            <a href="poetry.html" class="nav-link">Poetry</a>
+            <a href="setup.html" class="nav-link">Setup</a>
+            <a href="roadmap.html" class="nav-link">Roadmap</a>
+        </nav>
+
+        <div class="sep"></div>
+
+        <div class="doc-head reveal">
+            <h1 class="doc-title">short-drama app notes</h1>
+            <p class="doc-sub">a record of the conversation about reelshort and flickreels.</p>
+            <div class="post-meta">
+                <a href="blog.html">&larr; back to blog</a>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <article class="prose reveal">
+<p>a record of the short-drama app conversation: reelshort and
+flickreels. kept as it happened on 2026-12-07. quotes from the
+conversation are kept as written.</p>
+<h1 id="1-how-it-started">1. how it started</h1>
+<blockquote>
+<p>I kept getting Instagram ads for the ReelShort app, and the content
+actually intrigued me. I got addicted to the drama and ended up
+downloading it. The catch is that you either pay for VIP or watch
+ads.</p>
+</blockquote>
+<p><strong>reply.</strong></p>
+<p>that's the reelshort funnel working exactly as designed: vertical
+cliffhanger clips as instagram ads → download → the next episode is
+gated behind VIP or ad-watching. classic short-drama monetization.</p>
+<p>what's smart about it is that the ad isn't really an ad, it's a demo
+of the product's core loop. the clips are cut to show the exact beats
+that hook people: setup, humiliation/betrayal, a revenge or romance
+twist, cut right before the payoff. by the time you install, you've
+already consumed the first act, so the app just has to keep interrupting
+you at the right moments.</p>
+<p>the monetization is the same trick in a different form: 1-2 minute
+episodes, every one ending on an unresolved hook, and the next one gated
+by a timer, ads, or coins. VIP removes the friction. the "watch ads
+instead" path isn't charity; it monetizes the people who won't subscribe
+and subsidizes the paid acquisition. and because these are cheap
+vertical productions with unknown actors, they can throw many series at
+the wall and scale only the ones that retain.</p>
+<p>the addiction isn't the writing quality; it's the pacing. it's
+serialized tv compressed into a feed, with the cliffhanger doing the
+work a full episode used to do.</p>
+<h1 id="2-the-sites">2. the sites</h1>
+<blockquote>
+<p>Here is the site: <a
+href="https://www.reelshort.com/">https://www.reelshort.com/</a> (you
+can download the app there too). There is another one doing the same
+thing: <a
+href="https://www.flickreels.net/">https://www.flickreels.net/</a>.</p>
+</blockquote>
+<p><strong>reply.</strong></p>
+<p>they're the same machine with different skins, and that's the point.
+reelshort is the bigger, more polished one, with shelves for new
+release, top, reel original, hidden identity, love at first sight,
+pregnancy &amp; babies, plus an interactives shelf where the viewer
+makes choices. flickreels runs the same playbook: hot picks, 7-day star,
+all episodes. one go, find your gem, the same mafia / werewolf / rebirth
+/ billionaire / substitute-bride taxonomy, the same multilingual app
+funnel.</p>
+<p>the catalog is basically ad creative in bulk. they test dozens of
+series, watch which clips convert on meta and tiktok, then pour spend
+behind the winners. the website isn't the product; it's a storefront
+that pushes you to install the app, where billing, push notifications,
+and retention live.</p>
+<p>neither is trying to win on taste. they optimize click-through,
+episode completion, and paywall conversion. the shelf names ("takedown",
+"plot twists", "female awakening") are written for the person who just
+watched a 30-second betrayal clip, not for a design award. it works
+because the loop is tighter than the production quality: hook,
+cliffhanger, coin gate, repeat.</p>
+<p>the thing worth studying is the funnel, not the UI: the ad is the
+first episode, the site is the install cta, and the paywall lands
+exactly where the tension peaks.</p>
+<h1 id="3-are-they-ai">3. are they ai?</h1>
+<blockquote>
+<p>Those videos are AI-generated, right? They look like a kind of
+animation, but I know it is AI. The show that hooked me was The
+Mermaid's Tear. What is their design approach?</p>
+</blockquote>
+<p><strong>reply.</strong></p>
+<p>yes, and for this one it's official. reelshort's own faq calls
+<em>the mermaid's tear</em> "an ai-generated animated reelshort original
+production": 55 episodes, the first 15 free, then paid. it topped the
+paid microdrama charts for two weeks (about 56.6 million views in one
+week), so it's not a side experiment.</p>
+<p>the look isn't hand-drawn animation. it's a generative pipeline:
+script → keyframes/storyboards → image-to-video → voice/dub → edit.
+that's why it reads as "kind of animation" but with the uncanny,
+slightly morphing motion. the ai does the fantasy heavy lifting
+(mermaid, sea goddess, magic) that would be expensive to shoot.</p>
+<p>reelshort mixes both: real cast-and-crew dramas, and ai-generated
+animated originals. its faq labels every title yes/no, and by late 2026
+most new releases were the ai kind.</p>
+<p>the design grammar:</p>
+<ul>
+<li>vertical 9:16, face-first framing, close-ups; the phone is the
+screen</li>
+<li>60-120 second episodes, three beats, cut on the cliffhanger</li>
+<li>archetypes and tropes: hidden identity, betrayal, revenge, mermaid /
+werewolf / ceo / mafia</li>
+<li>high-contrast, saturated fantasy palettes; costumes do the character
+work</li>
+<li>dubbed voices and subtitles, localized titles, many languages</li>
+<li>first ~15 episodes free, then coins / vip / ads</li>
+</ul>
+<p>the ads are their own ai layer: synthetic scenes, synthetic
+voiceovers, recut from the show or invented for the ad. the ad you saw
+can be more ai than the episode it is selling.</p>
+<p>note: app.md is kept local only (gitignored). app.html is a local
+snapshot for reading; neither is pushed.</p>
+<h1 id="4-how-to-make-videos-like-that">4. how to make videos like
+that</h1>
+<blockquote>
+<p>How would I make videos like that? Add the answer to app.md as
+well.</p>
+</blockquote>
+<p><strong>reply.</strong></p>
+<p>the practical version. the goal is not one clip; it's a repeatable
+season machine: 40-80 episodes, 60-120 seconds each, 9:16, with a
+cliffhanger at the end of every one.</p>
+<h2 id="the-pipeline">the pipeline</h2>
+<p>story → beat sheet → shot list → character/style bible → keyframes →
+image-to-video → voice/lipsync → edit/grade → sound → publish.</p>
+<h2 id="1-write-the-season-first">1. write the season first</h2>
+<ul>
+<li>logline, main character, want, obstacle, secret.</li>
+<li>season arc in 3 acts; the big reveal lands around episode
+30-40.</li>
+<li>each episode = 3 beats + a cut before the payoff.</li>
+<li>episode 1 hook in the first 3 seconds; episode 15 is the paywall
+cliffhanger.</li>
+<li>keep the cast small (3-6 characters), locations reusable (house,
+office, hospital, mansion, forest), and props simple.</li>
+</ul>
+<p>episode template:</p>
+<table>
+<thead>
+<tr>
+<th>time</th>
+<th>beat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0-5s</td>
+<td>hook: the most humiliating or impossible image</td>
+</tr>
+<tr>
+<td>5-20s</td>
+<td>setup: who wants what, who is blocking it</td>
+</tr>
+<tr>
+<td>20-60s</td>
+<td>escalation: the lie, the betrayal, the reveal</td>
+</tr>
+<tr>
+<td>60-85s</td>
+<td>reversal: the power shift</td>
+</tr>
+<tr>
+<td>85-95s</td>
+<td>cliffhanger: cut before the answer</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-build-a-character-and-style-bible">2. build a character and
+style bible</h2>
+<ul>
+<li>character sheet: front, 3/4, side, 3-4 expressions, 2 outfits,
+hands, full body.</li>
+<li>lock a look: animated 3D / anime / painterly. animated is easier to
+keep consistent than photoreal.</li>
+<li>palette: 4-6 colors; one LUT for the whole season.</li>
+<li>motion rules: slow push-ins, simple pans, reaction shots. no complex
+fight choreography in ai.</li>
+<li>train a small LoRA per main character (Flux/SDXL) or use
+reference-image conditioning (IP-Adapter/ControlNet) if you don't want
+to train.</li>
+</ul>
+<h2 id="3-keyframes">3. keyframes</h2>
+<ul>
+<li>one keyframe per shot; for control, a start frame and an end
+frame.</li>
+<li>tools: Flux, SDXL, Midjourney, Ideogram, Kling Image, Imagen.</li>
+<li>always generate 9:16; inpaint/outpaint if needed.</li>
+<li>prompt template: subject + action + framing + lens + lighting +
+style + palette + "same character as reference".</li>
+<li>avoid text in the image; add subtitles in the edit.</li>
+</ul>
+<h2 id="4-image-to-video">4. image-to-video</h2>
+<ul>
+<li>use image-to-video, not text-to-video. the keyframe is the
+consistency anchor.</li>
+<li>generate 5-10 seconds per clip; stitch in the edit.</li>
+<li>simple camera moves; avoid fast hands, crowds, and complex
+physics.</li>
+<li>generate 3-5 takes per shot and keep the best.</li>
+<li>tools:
+<ul>
+<li>api: Kling, Runway Gen-4, Luma Ray, Hailuo/MiniMax, Google Veo,
+OpenAI Sora, Pika.</li>
+<li>local/open: Wan 2.x, HunyuanVideo, LTX-Video, CogVideoX, Mochi,
+through ComfyUI.</li>
+</ul></li>
+<li>upscale (Topaz, Real-ESRGAN) and interpolate (RIFE/FILM) before
+editing.</li>
+</ul>
+<h2 id="5-voice-lips-sound">5. voice, lips, sound</h2>
+<ul>
+<li>tts: ElevenLabs, MiniMax, Fish Audio, OpenAI TTS.</li>
+<li>lipsync: Hedra, Sync.so, HeyGen, LatentSync, Wav2Lip.</li>
+<li>music: Suno/Udio; sfx: ElevenLabs SFX, Freesound.</li>
+<li>dub/localize later: same script, new voices, same episode cuts.</li>
+</ul>
+<h2 id="6-edit">6. edit</h2>
+<ul>
+<li>DaVinci Resolve, CapCut, or Premiere; 9:16 timeline.</li>
+<li>cut every 1.5-3 seconds in dialogue scenes; hold only on
+reveals.</li>
+<li>subtitles burned in; large, high contrast.</li>
+<li>sound design does more for "production value" than resolution.</li>
+<li>export H.264, 1080×1920, loudness normalized.</li>
+</ul>
+<h2 id="7-consistency-system">7. consistency system</h2>
+<ul>
+<li>same LoRA + reference sheet + seed family for each character.</li>
+<li>same style prompt + LUT for every shot.</li>
+<li>continuity board: costume, injuries, props, locations, time of
+day.</li>
+<li>hide ai limits with shot/reverse shot, reaction cuts, inserts (phone
+screen, hand, door), and voice-over.</li>
+<li>keep a "bible" file next to the shot list; update it every
+episode.</li>
+</ul>
+<h2 id="8-automate-the-boring-parts">8. automate the boring parts</h2>
+<ul>
+<li>shot list as JSON/CSV: shot id, episode, duration, prompt, start/end
+frame, camera move, dialogue, character.</li>
+<li>script: keyframe api → video api → tts → lipsync → download → ffmpeg
+concat.</li>
+<li>local: ComfyUI graph (Flux → Wan I2V → RIFE → upscale) +
+ffmpeg.</li>
+<li>generate subtitles with Whisper, then fix names manually.</li>
+<li>queue with retries; log cost per shot.</li>
+</ul>
+<h2 id="9-cost-and-time">9. cost and time</h2>
+<ul>
+<li>pilot first: 3 episodes, measure cost per finished minute.</li>
+<li>api costs vary; a season is thousands of clips. budget for retries
+(3-5× the final cut).</li>
+<li>editing and sound are the real time sink; ai only removes the
+shoot.</li>
+<li>local GPU is cheaper per clip but slower and needs tuning.</li>
+</ul>
+<h2 id="10-publish-and-monetize">10. publish and monetize</h2>
+<ul>
+<li>same model as the apps: ~15 free episodes, then coins/VIP or
+rewarded ads.</li>
+<li>the ad is the best 30-60s cliffhanger, not a trailer.</li>
+<li>localize title, poster, and subtitles; the same cut can run in many
+markets.</li>
+<li>disclose ai-generated content and follow platform policy; don't
+clone real voices or likeness.</li>
+</ul>
+<h2 id="shot-list-example-90s-episode">shot list example (90s
+episode)</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>sec</th>
+<th>framing</th>
+<th>action</th>
+<th>audio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>0-4</td>
+<td>close</td>
+<td>freya dragged into the wedding hall, soaked</td>
+<td>gasps, music hit</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4-12</td>
+<td>wide</td>
+<td>anderson looks away; chloe smirks</td>
+<td>vows under whispers</td>
+</tr>
+<tr>
+<td>3</td>
+<td>12-25</td>
+<td>medium</td>
+<td>freya begs; anderson denies her</td>
+<td>"who are you?"</td>
+</tr>
+<tr>
+<td>4</td>
+<td>25-40</td>
+<td>close</td>
+<td>ring smashed; she stops crying</td>
+<td>glass crack</td>
+</tr>
+<tr>
+<td>5</td>
+<td>40-55</td>
+<td>low angle</td>
+<td>freya stands, eyes turn silver</td>
+<td>riser</td>
+</tr>
+<tr>
+<td>6</td>
+<td>55-70</td>
+<td>wide</td>
+<td>room freezes; water rises</td>
+<td>silence + drone</td>
+</tr>
+<tr>
+<td>7</td>
+<td>70-85</td>
+<td>close</td>
+<td>she whispers the threat</td>
+<td>whisper</td>
+</tr>
+<tr>
+<td>8</td>
+<td>85-90</td>
+<td>cut to black</td>
+<td>smash cut</td>
+<td>sting</td>
+</tr>
+</tbody>
+</table>
+<h2 id="starter-stacks">starter stacks</h2>
+<ul>
+<li>fastest: Flux/Midjourney keyframes + Kling or Runway + ElevenLabs +
+Hedra + CapCut.</li>
+<li>local/open: ComfyUI + Flux + Wan 2.x + RIFE + LatentSync +
+DaVinci.</li>
+<li>cheapest pilot: Kling + ElevenLabs + CapCut, 5 episodes, one
+location, two characters.</li>
+</ul>
+<h2 id="48-hour-pilot">48-hour pilot</h2>
+<ol type="1">
+<li>day 1 morning: logline, 5-episode beat sheet, character sheet.</li>
+<li>day 1 afternoon: style tests, 10 keyframes, pick the model.</li>
+<li>day 2: render episode 1 shots, voice, lipsync, edit.</li>
+<li>review: does the first 5 seconds work without sound? if not, fix the
+hook before scaling.</li>
+</ol>
+<h2 id="pitfalls">pitfalls</h2>
+<ul>
+<li>text-to-video for characters: faces drift. use keyframes + I2V.</li>
+<li>too many characters/locations: consistency breaks. keep it
+small.</li>
+<li>photoreal: uncanny. stylized animation hides artifacts.</li>
+<li>long clips: more drift. 5-10s and cut.</li>
+<li>no sound design: feels cheap even with good images.</li>
+<li>skipping the hook: the ad and episode 1 live or die in 3
+seconds.</li>
+</ul>
+<h1 id="5-the-money">5. the money</h1>
+<blockquote>
+<p>How much revenue do they generate, and what does it cost to run?</p>
+</blockquote>
+<p><strong>reply.</strong></p>
+<p>reelshort is the only one with credible public numbers, because its
+parent (crazy maple studio / col group) and media partners asia report
+them. flickreels does not publish, so everything there is a third-party
+estimate with a wide band.</p>
+<h2 id="reelshort">reelshort</h2>
+<table>
+<thead>
+<tr>
+<th>year</th>
+<th>revenue</th>
+<th>profit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2023</td>
+<td>$97m</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>$400m</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>$785m</td>
+<td>net loss ~$12m</td>
+</tr>
+<tr>
+<td>2026e</td>
+<td>$1.05b</td>
+<td>ebitda <span
+class="math inline">63<em>m</em>, <em>n</em><em>e</em><em>t</em> </span>40m</td>
+</tr>
+<tr>
+<td>2027e</td>
+<td>$1.4b</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>2028e</td>
+<td>$1.7b</td>
+<td>ebitda $306m, net $225m</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>~29% of the ex-china microdrama market; dramaBox 21%, dramaWave
+13%.</li>
+<li>q1 2026 in-app purchases ~$140m (sensor tower).</li>
+<li>286m+ downloads, ~70m monthly users.</li>
+<li>2025 was growth at a loss; 2026 is the first year of real
+profit.</li>
+</ul>
+<h2 id="where-the-money-goes-2025">where the money goes (2025)</h2>
+<ul>
+<li>marketing / user acquisition: ~55% of revenue (~$430m).</li>
+<li>app store fees: up to 30% of iap.</li>
+<li>production, staff, dubbing, localization, overhead.</li>
+<li>result: ~<span
+class="math inline">785<em>m</em><em>i</em><em>n</em>, </span>797m out,
+~$12m net loss.</li>
+<li>2026: marketing falls under 50%, ebitda ~6%, net ~4%.</li>
+<li>2028: marketing ~44%, net ~13%.</li>
+</ul>
+<p>the point: it is a paid-acquisition machine, not a content-margin
+business. the shows are the ad creative.</p>
+<h2 id="flickreels">flickreels</h2>
+<ul>
+<li>no official revenue. third-party estimates are noisy:
+<ul>
+<li>sensor tower: ~$4m/month (one market/slice).</li>
+<li>appgazers: ~<span
+class="math inline">5 − 33<em>m</em>/<em>m</em><em>o</em><em>n</em><em>t</em><em>h</em><em>i</em><em>o</em><em>s</em>+ </span>1-6.5m/month
+google play (80% bands).</li>
+<li>apptrendkit: ~$25m/month app store.</li>
+</ul></li>
+<li>rough read: <span class="math inline">100<em>m</em>−</span>300m/year
+gross, still an order of magnitude smaller than reelshort.</li>
+<li>treat the numbers as estimates, not reported financials.</li>
+</ul>
+<h2 id="cost-to-make">cost to make</h2>
+<table>
+<thead>
+<tr>
+<th>path</th>
+<th>per episode</th>
+<th>per title / season</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>traditional live-action</td>
+<td>rmb 50k-100k (~<span class="math inline">7<em>k</em>−</span>14k);
+premium rmb 500k-3m (~<span
+class="math inline">70<em>k</em>−</span>420k)</td>
+<td>rmb 500k-1.5m (~<span
+class="math inline">70<em>k</em>−</span>210k)</td>
+</tr>
+<tr>
+<td>ai</td>
+<td>≤rmb 5k (~$700)</td>
+<td>rmb 100k-300k (~<span
+class="math inline">14<em>k</em>−</span>42k)</td>
+</tr>
+<tr>
+<td>ai per minute</td>
+<td>rmb 1k-1.5k (~<span class="math inline">140−</span>210)</td>
+<td>n/a</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>documented solo case: rmb 2,900 (~<span
+class="math inline">400)<em>f</em><em>o</em><em>r</em>35<em>e</em><em>p</em><em>i</em><em>s</em><em>o</em><em>d</em><em>e</em><em>s</em>/42<em>m</em><em>i</em><em>n</em><em>u</em><em>t</em><em>e</em><em>s</em>( </span>10/minute).</li>
+<li>ai cuts production ~90% and timeline from 15-30 days to 1-7
+days.</li>
+<li>but marketing is the real cost: 70-90% of revenue in china; app
+stores 30%; ~90% of ai short-drama companies lose money; hit rate
+0.1-0.16% for ai vs 5-10% live-action.</li>
+</ul>
+<h2 id="so-what">so what</h2>
+<ul>
+<li>a 60 × 90s season is ~90 minutes. generation at <span
+class="math inline">10−</span>200/minute is <span
+class="math inline">900−</span>18k; plus voice, music, edit, labor. a
+rough pilot can be <span class="math inline">1<em>k</em>−</span>5k; a
+polished season <span class="math inline">15<em>k</em>−</span>50k.</li>
+<li>reelshort shows the ceiling: ~$1b revenue, but only ~4% net margin
+in the first profit year.</li>
+<li>making the video is cheap. making people watch is the expensive
+part.</li>
+</ul>
+<h1 id="6-if-it-has-to-be-done-in-tanzania">6. if it has to be done in
+Tanzania</h1>
+<blockquote>
+<p>If this had to be done in Tanzania, how would it work?</p>
+</blockquote>
+<p><strong>reply.</strong></p>
+<p>the reelshort playbook does not transplant 1:1. tanzania is
+android-first, mobile-money-first, data-sensitive, and has a much lower
+arpu. the shape that works is: swahili micro-drama + a cheap android/pwa
+app + mobile-money unlocks + telco bundles + whatsapp/tiktok
+distribution.</p>
+<h2 id="the-content">the content</h2>
+<ul>
+<li>swahili first, english second. swahili also travels: kenya, uganda,
+rwanda, burundi, drc, malawi, zambia.</li>
+<li>localize the tropes. werewolf/ceo/mafia become: majini/mizimu,
+inheritance and family property, the rich uncle from the city, the
+church/mosque, bongo music, football, the village vs dar.</li>
+<li>keep the 60-120s episode, 3 beats, cliffhanger. the pacing is
+universal; the texture is local.</li>
+<li>cast from the bongo movie and theatre pool. shoot in dar, arusha,
+mwanza, zanzibar. reuse locations.</li>
+<li>hybrid: live-action for dialogue and faces, ai for fantasy/vfx,
+posters, dubbing, and ad variants.</li>
+</ul>
+<h2 id="the-production">the production</h2>
+<ul>
+<li>pilot: 5 episodes, one location, 3-5 actors, 7-10 shooting
+days.</li>
+<li>season: 40-60 episodes, 10-15 shooting days, 3-6 locations.</li>
+<li>budget (rough, usd):
+<ul>
+<li>pilot: <span class="math inline">2<em>k</em>−</span>6k (script,
+cast, crew, gear, locations, edit, sound, data, transport).</li>
+<li>season: <span class="math inline">10<em>k</em>−</span>30k
+live-action; <span class="math inline">5<em>k</em>−</span>15k if you
+lean on ai and a small crew.</li>
+</ul></li>
+<li>ai tools are priced in usd and need foreign cards. options: a
+virtual dollar card, a reseller, or open-source models on rented gpus
+paid with a card/crypto.</li>
+<li>power and bandwidth are the real production risks: backup power, two
+isps or a 4g/5g router, shoot in 1080p but deliver 480p/720p.</li>
+</ul>
+<h2 id="the-app">the app</h2>
+<ul>
+<li>android first; a pwa is cheaper than a native app and avoids
+app-store billing.</li>
+<li>low bitrate, small apk/pwa, offline download for one or two
+episodes, data-saver mode.</li>
+<li>login with phone number, not email; otp via sms.</li>
+<li>app store billing is weak in tanzania: cards are rare, carrier
+billing is limited. use a web store + mobile money.</li>
+<li>payments: m-pesa, mixx by yas (tigo pesa), airtel money, halopesa;
+aggregators: clickspesa, selcom, azampay, pesapal.</li>
+<li>price in tzs, not usd: e.g. tzs 500-1,000 per unlock, tzs
+2,000-5,000 weekly, tzs 10,000-20,000 season. test.</li>
+<li>reminders and receipts by sms/whatsapp; a ussd fallback for feature
+phones.</li>
+</ul>
+<h2 id="the-distribution">the distribution</h2>
+<ul>
+<li>tiktok, instagram reels, facebook, whatsapp status and groups. the
+ad is the first 30-45 seconds of the best episode.</li>
+<li>radio and tv are still huge: local stations, azam tv, startimes; a
+30s spot + a presenter mention.</li>
+<li>influencers: bongo actors, comedians, musicians, radio hosts. give
+them a code and a revenue share.</li>
+<li>telco bundles: zero-rated video or a data bundle with vodacom, yas,
+airtel, halotel. this is the single biggest unlock for reach.</li>
+<li>community: whatsapp/telegram channel for episode drops, polls for
+the next plot, and referrals.</li>
+</ul>
+<h2 id="the-money">the money</h2>
+<ul>
+<li>arpu is low, so the model is volume + bundles + ads, not $10
+subscriptions.</li>
+<li>revenue mix: mobile-money unlocks (60-80%), telco rev-share/bundles
+(10-20%), ads/sponsors (10-20%).</li>
+<li>local sponsors: azam, nmb, crdb, vodacom, yas, airtel, coca-cola,
+serengeti, kilimanjaro, radio stations.</li>
+<li>ad cpm is low; direct sponsorships and product placement pay better
+than admob.</li>
+<li>piracy is real: watermark, release weekly, keep the last 2 episodes
+paid, sell live/offline events.</li>
+</ul>
+<h2 id="the-legal">the legal</h2>
+<ul>
+<li>register the business; tax (tra, vat), and digital-service
+rules.</li>
+<li>content classification with the tanzania film board; check tcra
+rules for online content.</li>
+<li>copyright: cosota for music/film; contracts with actors for likeness
+and voice; ai disclosure.</li>
+<li>data protection: pdpa 2022, register with the pdpc if you process
+personal data.</li>
+<li>payments: use a licensed aggregator; don't hold customer funds
+yourself unless licensed by the bank of tanzania.</li>
+</ul>
+<h2 id="the-90-day-pilot">the 90-day pilot</h2>
+<ol type="1">
+<li>weeks 1-2: pick one genre, write 10 episodes, cast 3 actors, lock
+one location.</li>
+<li>weeks 3-4: shoot 5 episodes, edit, sound, subtitles.</li>
+<li>week 5: build a pwa + mobile-money unlock; test tzs 500 vs tzs
+1,000.</li>
+<li>weeks 6-8: run tiktok/instagram ads with 3 cuts; post free episodes;
+collect whatsapp numbers.</li>
+<li>weeks 9-12: measure cost per install, episode completion, conversion
+to paid, repeat unlock. kill or scale.</li>
+</ol>
+<h2 id="what-not-to-do">what not to do</h2>
+<ul>
+<li>don't copy werewolf/ceo/mafia literally; localize.</li>
+<li>don't price at us levels.</li>
+<li>don't rely on google play billing.</li>
+<li>don't ignore data cost and low-end android.</li>
+<li>don't skip contracts and likeness rights.</li>
+<li>don't spend on ads before the first 5 episodes retain.</li>
+</ul>
+<h2 id="the-honest-read">the honest read</h2>
+<ul>
+<li>tanzania alone is a small arpu market; the real prize is
+swahili-speaking east africa.</li>
+<li>the content is cheap to make; distribution and payments are the
+moat.</li>
+<li>the telco partnership is the difference between a hobby and a
+business.</li>
+</ul>
+<h1 id="7-kotlin-react-native-flutter-or-pwa">7. kotlin, react native,
+flutter, or pwa</h1>
+<blockquote>
+<p>i was thinking a kotlin or react native app what do you think? and i
+was thinking of flutter too.</p>
+</blockquote>
+<p><strong>reply.</strong></p>
+<p>for a short-drama app in tanzania, the app is mostly a vertical video
+feed, episode list, paywall, mobile-money checkout, phone login,
+downloads and push. video playback is native in all four options. the
+real differences are app size, performance on low-end android, payments,
+and how fast you can ship.</p>
+<table>
+<thead>
+<tr>
+<th>option</th>
+<th>pros</th>
+<th>cons</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>kotlin (native android)</td>
+<td>best performance and smallest app; media3/exoplayer, offline
+downloads, background playback, workmanager; native intents for
+ussd/deep links, sms otp and mobile money; play store distribution; good
+on low-end devices</td>
+<td>android only; ios needs a separate app later; slower if you are not
+already an android dev; more ui code</td>
+</tr>
+<tr>
+<td>flutter</td>
+<td>one codebase for android and ios; single ui layer, so it looks the
+same everywhere; good 60fps feel with impeller; small-ish apk once you
+tree-shake; video via video_player, better: media_kit or chewie wrapping
+exoplayer; dart is easy to pick up</td>
+<td>dart is one more language, and your web/next skills do not carry
+over; video, background playback and downloads still need platform
+channels; bigger apk than pure kotlin; plugins for payments, sms and
+downloads are thinner; ios still needs a mac to build</td>
+</tr>
+<tr>
+<td>react native</td>
+<td>one codebase for android and ios; you already know
+react/next/typescript; fast ui iteration; large ecosystem; video still
+runs on native exoplayer</td>
+<td>larger app size; native modules for payments, sms, background
+playback and downloads; can be slower on low-end android; expo go is not
+enough, use bare workflow or dev builds</td>
+</tr>
+<tr>
+<td>pwa (next.js)</td>
+<td>fastest to ship; one codebase for web and mobile web; no app-store
+fees; easy to share by link or whatsapp; you already know next.js; easy
+to change the paywall and content</td>
+<td>weaker offline and downloads; push notifications are limited on ios;
+no play store presence; video caching and drm are harder; users may not
+trust a browser paywall; data usage</td>
+</tr>
+</tbody>
+</table>
+<h2 id="where-flutter-sits">where flutter sits</h2>
+<p>flutter is the strongest "one app for both platforms" answer after
+react native, and in some ways better: one ui codebase instead of a
+bridge, predictable 60fps, and a single rendering path so android and
+ios look identical. for a video feed with a paywall, that consistency
+matters when you are shipping fast.</p>
+<p>the costs are real for this product though. dart is not web, so the
+next.js/react skills you already have do not transfer. video playback,
+background playback, offline downloads and push all end up in platform
+channels or third-party plugins, which is the same native work you were
+trying to avoid. and the apk is bigger than a lean kotlin build, which
+matters on 2g and low-end android.</p>
+<p>the honest ranking for your case:</p>
+<ul>
+<li>pwa: fastest, cheapest, best fit for testing content and
+paywall.</li>
+<li>kotlin: best android product once you know what you are
+selling.</li>
+<li>flutter: best if ios is coming soon and you want one team and one
+codebase.</li>
+<li>react native: fine if you want to stay in the javascript world.</li>
+</ul>
+<h2 id="what-i-would-do">what i would do</h2>
+<p>start with the pwa. it fits the market: android-first,
+data-sensitive, mobile-money-first, and it avoids the 30% app-store cut
+while you are still testing content and pricing. use next.js, hls at
+240p/360p/480p, phone-number login with sms otp, and a mobile-money
+checkout through clickspesa, selcom, azampay or pesapal.</p>
+<p>if the content and paywall hold, wrap the pwa in a trusted web
+activity for the play store, or build a kotlin app for the retention
+features: offline downloads, push, background playback and native
+payment deep links. kotlin is the better long-term fit for a video-first
+android product in this market.</p>
+<p>choose flutter if you want one app for android and ios from one
+codebase and you are fine writing dart. pick react native instead only
+if you want to stay in javascript and ios is a near-term requirement.
+for either, use native video playback, native modules for mobile money
+and sms, and test on a 2gb android go device before you commit.</p>
+<p>the order:</p>
+<ol type="1">
+<li>pwa plus mobile money. prove the hook and the paywall.</li>
+<li>kotlin app for android retention and the play store.</li>
+<li>flutter or react native only if ios becomes worth it. a separate
+swift app is the other option.</li>
+</ol>
+<p>do not start with a heavy native app before the content works.
+reelshort spends about 55% of revenue on acquisition; the app is the
+storefront, not the moat.</p>
+<h2 id="decision">decision</h2>
+<blockquote>
+<p>i will start with pwa, then react native.</p>
+</blockquote>
+<p>decided on 2026-12-08. this is the plan now, not a suggestion.</p>
+<ol type="1">
+<li>pwa first. next.js, phone-number login with sms otp, mobile-money
+checkout, hls at 240p/360p/480p. no app-store cut while the content and
+the paywall are still being tested. share it by link and whatsapp, and
+wrap it in a trusted web activity for the play store when it holds.</li>
+<li>react native second. one codebase for android and ios, staying in
+react/next/typescript, video on native exoplayer, and native modules for
+mobile money, sms and background playback. this is where offline
+downloads, push and app-store presence come from.</li>
+</ol>
+<p>kotlin and flutter stay on the shelf. they come back only if the pwa
+hits a real wall, or if react native turns out slower on a 2gb android
+go device than expected. the order is fixed: prove the hook and the
+paywall in the pwa first, then build the app for retention.</p>
+<h2 id="how-to-make-it-fast-on-low-end-devices">how to make it fast on
+low-end devices</h2>
+<p>the react native step will use expo, and the real test device is a
+2gb ram phone. if you are targeting markets where 2GB RAM phones are
+common, you can make a React Native app perform well by following a few
+strict practices:</p>
+<ul>
+<li><strong>Use the New Architecture &amp; Hermes:</strong> Ensure
+Hermes (the lightweight JS engine built for React Native) and the New
+Architecture (Fabric/TurboModules) are enabled. Hermes drastically
+reduces startup time and memory consumption. In Expo this is
+<code>newArchEnabled: true</code> in app.json, and Hermes is already the
+default engine.</li>
+<li><strong>Replace FlatList with FlashList:</strong> Standard lists
+struggle with memory recycling on low-end phones. Shopify's
+@shopify/flash-list recycles views much more efficiently, keeping
+scrolling at a steady 60fps. It runs in Expo with no config plugin.</li>
+<li><strong>Optimize Images Aggressively:</strong> Use a caching library
+like expo-image or react-native-fast-image, serve WebP formats, and
+ensure your backend resizes images before sending them to the phone.
+With Expo, expo-image is the default pick.</li>
+<li><strong>Keep Animations on the UI Thread:</strong> Use
+react-native-reanimated instead of the built-in Animated API so
+animations don't stutter when the JavaScript thread gets busy.
+Reanimated already ships with Expo.</li>
+<li><strong>Enable ProGuard / R8 and App Bundles:</strong> Shrink your
+Android build size and strip unused native code so the app takes up less
+memory on disk and in RAM. In EAS Build this is
+<code>enableProguardInReleaseBuilds: true</code>, and an AAB is what the
+Play Store takes anyway.</li>
+</ul>
+<p>expo go is not enough for this. the moment payments, sms otp or
+background playback pull in a native module, use a development build
+(<code>npx expo prebuild</code> or an eas build), and test it on a 2gb
+android go device before trusting any of the numbers.</p>
+<h1 id="8-brand-and-logo">8. brand and logo</h1>
+<p>name: papo. chosen 2026-12-08. "papo hapo" means right here, right
+now, which is what the product sells. candidate tagline: "drama, papo
+hapo."</p>
+<h2 id="reelshorts-logo-sampled">reelshort's logo, sampled</h2>
+<p>the reference is reelshort's app icon, sampled from the 512px app
+store artwork on 2026-12-08. the mark is a bold white R with a play
+button cutout, on a diagonal gradient, with a small TV label in the
+corner.</p>
+<table>
+<thead>
+<tr>
+<th>position on the icon</th>
+<th>hex</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>top-left, pink</td>
+<td>#e83ba7</td>
+</tr>
+<tr>
+<td>upper-left</td>
+<td>#ee3590</td>
+</tr>
+<tr>
+<td>mid pink</td>
+<td>#fa2c5d</td>
+</tr>
+<tr>
+<td>center red, the most common color after white</td>
+<td>#ff2641</td>
+</tr>
+<tr>
+<td>bottom-right, orange</td>
+<td>#f97628</td>
+</tr>
+<tr>
+<td>lettermark</td>
+<td>#ffffff</td>
+</tr>
+</tbody>
+</table>
+<p>the structure is: a hot gradient running pink to red to orange, one
+white letter you can read at 40px, and a small corner label. that is the
+category language.</p>
+<h2 id="papo-logo-colors">papo logo colors</h2>
+<p>same structure, papo's palette, so it reads as the same category
+without being a copy.</p>
+<table>
+<thead>
+<tr>
+<th>element</th>
+<th>value</th>
+<th>use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gradient start, top-left</td>
+<td>#ff9500</td>
+<td>amber, the light end</td>
+</tr>
+<tr>
+<td>gradient mid</td>
+<td>#ff5a1f</td>
+<td>papo primary, the body of the icon</td>
+</tr>
+<tr>
+<td>gradient end, bottom-right</td>
+<td>#d93e00</td>
+<td>deep, the anchor</td>
+</tr>
+<tr>
+<td>mark, the word papo or a single p</td>
+<td>#ffffff</td>
+<td>white on orange, same as reelshort's R</td>
+</tr>
+<tr>
+<td>corner label, optional papo tag</td>
+<td>#0b0b0f on #f59e0b</td>
+<td>black on gold, gold is the paid and brand signal</td>
+</tr>
+<tr>
+<td>mark on dark backgrounds</td>
+<td>#f5f5f7</td>
+<td>app UI, player, share cards</td>
+</tr>
+</tbody>
+</table>
+<p>the gradient in one line:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode css"><code class="sourceCode css"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>background<span class="in">:</span> linear-gradient<span class="in">(</span>135deg<span class="op">,</span> <span class="pp">#ff9500</span> 0%<span class="op">,</span> <span class="pp">#ff5a1f</span> 45%<span class="op">,</span> <span class="pp">#d93e00</span> 100%<span class="in">)</span>;</span></code></pre></div>
+<p>the direction matches reelshort, top-left to bottom-right at 135deg,
+but where theirs ends in orange, papo's ends in deep red-orange and
+starts in gold, so at thumbnail size the two do not read as the same
+icon.</p>
+<p>these are not a separate palette. the logo gradient is the brand
+palette: #ff9500, #ff5a1f and #d93e00 are the same three values as the
+brand's gradient partner, primary and pressed colors in plan.md. one
+palette, used in two places.</p>
+<h2 id="the-icon-decision">the icon decision</h2>
+<p>the gradient icon is the choice for the store listing. it carries
+heat and looks like it belongs in the entertainment category. a black
+square with an orange mark reads more like a utility.</p>
+<p>the black square with an orange papo mark is kept as the fallback for
+small and monochrome contexts: favicon, notification icon, and the
+android adaptive icon background.</p>
+<h1 id="sources">sources</h1>
+<ul>
+<li>the mermaid's tear on reelshort: <a
+href="https://www.reelshort.com/movie/the-mermaid-s-tear-6ae05732c3f25f52170eb58b">https://www.reelshort.com/movie/the-mermaid-s-tear-6ae05732c3f25f52170eb58b</a></li>
+<li>reelshort's ai faq and labelling, via shortdramadesk: <a
+href="https://shortdramadesk.com/blog/is-reelshort-ai-generated">https://shortdramadesk.com/blog/is-reelshort-ai-generated</a></li>
+<li>the hollywood reporter vertical index, via threads: <a
+href="https://www.threads.com/@hollywoodreporter/post/Dfz5anllLjP">https://www.threads.com/@hollywoodreporter/post/Dfz5anllLjP</a></li>
+<li>reelshort revenue and profit, media partners asia via variety: <a
+href="https://variety.com/2026/tv/news/reelshort-1-billion-revenue-profit-2026-mpa-1236828885/">https://variety.com/2026/tv/news/reelshort-1-billion-revenue-profit-2026-mpa-1236828885/</a></li>
+<li>short-drama in-app purchases, sensor tower: <a
+href="https://sensortower.com/blog/state-of-short-drama-apps-2025">https://sensortower.com/blog/state-of-short-drama-apps-2025</a></li>
+<li>ai short-drama costs, mankun law: <a
+href="https://mankunlaw.com/en/insights/ai-short-drama-cost-and-legal-risks">https://mankunlaw.com/en/insights/ai-short-drama-cost-and-legal-risks</a></li>
+<li>ai short-drama cost table, jojo ventures: <a
+href="https://jojo.ventures/chinese-ai-short-dramas">https://jojo.ventures/chinese-ai-short-dramas</a></li>
+<li>flickreels estimates, appgazers: <a
+href="https://appgazers.com/reports/apps/ios-6514312894">https://appgazers.com/reports/apps/ios-6514312894</a></li>
+<li>tcra: <a
+href="https://www.tcra.go.tz/">https://www.tcra.go.tz/</a></li>
+<li>tanzania film board: <a
+href="https://www.filmboard.go.tz/">https://www.filmboard.go.tz/</a></li>
+<li>cosota: <a
+href="https://www.cosota.go.tz/">https://www.cosota.go.tz/</a></li>
+<li>pdpc: <a
+href="https://www.pdpc.go.tz/">https://www.pdpc.go.tz/</a></li>
+<li>clickspesa: <a
+href="https://clickpesa.com/">https://clickpesa.com/</a></li>
+<li>selcom: <a href="https://selcom.net/">https://selcom.net/</a></li>
+<li>azampay: <a
+href="https://azampay.co.tz/">https://azampay.co.tz/</a></li>
+<li>pesapal: <a
+href="https://www.pesapal.com/">https://www.pesapal.com/</a></li>
+</ul>
+<h1 id="links">links</h1>
+<ul>
+<li>reelshort: <a
+href="https://www.reelshort.com/">https://www.reelshort.com/</a></li>
+<li>flickreels: <a
+href="https://www.flickreels.net/">https://www.flickreels.net/</a></li>
+<li>the mermaid's tear: <a
+href="https://www.reelshort.com/movie/the-mermaid-s-tear-6ae05732c3f25f52170eb58b">https://www.reelshort.com/movie/the-mermaid-s-tear-6ae05732c3f25f52170eb58b</a></li>
+</ul>
+
+        </article>
+
+        <div class="sep"></div>
+
+
+        <h2 class="section-title">Let&rsquo;s connect</h2>
+        <div class="sep"></div>
+
+        <div class="connect reveal">
+            <p class="connect-note">Find me on these platforms</p>
+            <div class="connect-list">
+                <a class="connect-link" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="connect-link" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="connect-link" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="connect-link" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="connect-link" href="mailto:mwalyangashadrack@gmail.com">Mail</a>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <footer class="site-footer">
+            <span>&copy; 2026 Sheddy.</span>
+            <span class="foot-hand">stay curious</span>
+        </footer>
+    </div>
+
+    <audio id="audio" preload="none">
+        <source src="audio/Beyond_the_Bullet_Points__Unpacking_a_Young_Technologist_s_Self-Driven_Journey_from_Tanzania_to_Tech.m4a" type="audio/mp4" />
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

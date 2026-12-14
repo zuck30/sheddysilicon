@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="how the .tex files in this repo become the .pdf files that ship with it." />
+    <meta name="author" content="Shadrack" />
+    <meta property="og:title" content="texengine | Sheddysilicon" />
+    <meta property="og:description" content="how the .tex files in this repo become the .pdf files that ship with it." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sheddysilicon.netlify.app/texengine.html" />
+    <meta property="og:image" content="images/profile.jpeg" />
+    <title>texengine</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/sheddy.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="px-cat" aria-hidden="true">
+        <svg viewBox="0 0 16 16">
+            <g fill="currentColor">
+                <rect x="4" y="1" width="1" height="2" />
+                <rect x="8" y="1" width="1" height="2" />
+                <rect x="3" y="2" width="7" height="1" />
+                <rect x="2" y="3" width="9" height="4" />
+                <rect x="3" y="7" width="7" height="5" />
+                <rect x="11" y="6" width="1" height="3" />
+                <rect x="12" y="8" width="1" height="2" />
+                <rect x="10" y="9" width="2" height="1" />
+                <rect x="4" y="12" width="2" height="1" />
+                <rect x="7" y="12" width="2" height="1" />
+            </g>
+            <g fill="var(--bg)">
+                <rect x="4" y="4" width="1" height="1" />
+                <rect x="7" y="4" width="1" height="1" />
+            </g>
+        </svg>
+    </div>
+
+    <div class="page-frame">
+        <!-- ============ Header ============ -->
+        <header class="site-head">
+            <div class="head-left">
+                <div class="avatar-frame">
+                    <img src="assets/laptop-neon-for-card-background-removed.webp" alt="Shadrack" width="90" height="90" />
+                </div>
+                <div class="head-meta">
+                    <span class="flag" role="img" aria-label="Tanzania"></span>
+                    <div>
+                        <h1 class="head-name">Sheddysilicon</h1>
+                        <span class="head-tagline">computer engineer • developer • creator</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="head-actions">
+                <div class="head-tools">
+                    <button class="icon-btn" id="musicBtn" aria-label="Play background music">
+                        <img class="icon-sound-off" src="assets/icons/flaticon/sound-off.png" alt="" />
+                        <img class="icon-sound-on" src="assets/icons/flaticon/sound-on.png" alt="" />
+                    </button>
+                    <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+                        <img class="icon-theme-dark" src="assets/icons/flaticon/theme-dark.png" alt="" />
+                        <img class="icon-theme-light" src="assets/icons/flaticon/theme-light.png" alt="" />
+                    </button>
+                </div>
+
+                <div class="follow-wrap">
+                    <span class="follow-label">follow me</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 4c6 1 11 5 12 13" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 14l3 4 4-2" />
+                    </svg>
+                </div>
+
+                <div class="head-socials">
+                    <a class="social-btn" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" /></svg>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ============ Nav ============ -->
+                <nav class="nav-row" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="blog.html" class="nav-link">Blog</a>
+            <a href="poetry.html" class="nav-link">Poetry</a>
+            <a href="setup.html" class="nav-link">Setup</a>
+            <a href="roadmap.html" class="nav-link">Roadmap</a>
+        </nav>
+
+        <div class="sep"></div>
+
+        <div class="doc-head reveal">
+            <h1 class="doc-title">texengine</h1>
+            <p class="doc-sub">how the .tex files in this repo become the .pdf files that ship with it.</p>
+            <div class="post-meta">
+                <a href="blog.html">&larr; back to blog</a>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <article class="prose reveal">
+<h2 id="texenginemd">texengine.md</h2>
+<p>how the <code>.tex</code> files in this repo become the
+<code>.pdf</code> files that ship with it. there is <strong>no ci step,
+no makefile, no <code>latexmk</code></strong>: every pdf is compiled
+locally and committed. github pages only serves the committed pdf, and
+the <code>.tex</code> sources are excluded from the build (see
+<code>_config.yml</code>).</p>
+<h2 id="1-engine">1. engine</h2>
+<table align="center">
+  <tr><td><strong>engine</strong></td><td><code>pdflatex</code>, pdftex 3.141592653-2.6-1.40.27</td></tr>
+  <tr><td><strong>distribution</strong></td><td>tex live 2025</td></tr>
+  <tr><td><strong>binary</strong></td><td><code>/Library/TeX/texbin/pdflatex</code></td></tr>
+  <tr><td><strong>output</strong></td><td><code>.pdf</code> directly, no <code>.dvi</code> and no postscript step</td></tr>
+</table>
+
+<p>check the local install with <code>pdflatex --version</code>.
+pdflatex is used rather than xelatex or lualatex because every document
+here needs only typefaces that ship with tex live. system fonts such as
+real cambria or georgia would need xelatex with
+<code>fontspec</code>.</p>
+<h2 id="2-the-build-command">2. the build command</h2>
+<p>every document is built with the same loop, three times:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> 1 2 3<span class="kw">;</span> <span class="cf">do</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="ex">pdflatex</span> <span class="at">-interaction</span><span class="op">=</span>nonstopmode <span class="at">-halt-on-error</span> document.tex</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="cf">done</span></span></code></pre></div>
+<h2 id="the-three-passes">the three passes</h2>
+<table align="center">
+  <tr><td><strong>pass 1</strong></td><td>writes <code>.aux</code>, <code>.toc</code> and <code>.out</code>, cross references are still <code>??</code></td></tr>
+  <tr><td><strong>pass 2</strong></td><td>resolves <code>\ref</code>, <code>\pageref</code>, toc entries and hyperlinks</td></tr>
+  <tr><td><strong>pass 3</strong></td><td>stabilises <code>\pageref{LastPage}</code> and the final toc page numbers</td></tr>
+</table>
+
+<p>a single pass leaves the footer reading <code>Page 1 of ??</code> and
+the table of contents empty. two passes are usually enough, three is the
+safe habit, and it is what fixes the
+<code>Page \thepage\ of \pageref{LastPage}</code> pattern used in the
+tender documents.</p>
+<h2 id="flags">flags</h2>
+<table align="center">
+  <tr><td><strong>-interaction=nonstopmode</strong></td><td>never stop for keyboard input, run to the end so the log is complete</td></tr>
+  <tr><td><strong>-halt-on-error</strong></td><td>abort on the first hard error instead of producing a broken pdf</td></tr>
+</table>
+
+<h2 id="3-documents-in-this-repo">3. documents in this repo</h2>
+<table align="center">
+  <tr><td><strong>source</strong></td><td><strong>output</strong></td><td><strong>face</strong></td></tr>
+  <tr><td><code>profile/profile-1/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica</td></tr>
+  <tr><td><code>profile/profile-1/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-1/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-1/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-1/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-1/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-2/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica</td></tr>
+  <tr><td><code>profile/profile-2/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-2/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-2/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-2/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-2/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-3/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (stars solid layout)</td></tr>
+  <tr><td><code>profile/profile-3/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-3/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-3/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-3/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-3/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-4/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (curriculum vitae layout)</td></tr>
+  <tr><td><code>profile/profile-4/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-4/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-4/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-4/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-4/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-5/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (structured cv layout)</td></tr>
+  <tr><td><code>profile/profile-5/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-5/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-5/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-5/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-5/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-6/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (venture timeline layout)</td></tr>
+  <tr><td><code>profile/profile-6/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-6/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-6/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-6/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-6/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-7/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>mathptmx (software engineer timeline layout)</td></tr>
+  <tr><td><code>profile/profile-7/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-7/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-7/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-7/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-7/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+</table>
+
+<h2 id="4-font-variants">4. font variants</h2>
+<p>seven designs live side by side. within each folder, all six files
+are identical except for one block in the preamble:
+<code>profile-1</code> is the plain one-column layout,
+<code>profile-2</code> is the dotted-rule layout with the coloured top
+bar, <code>profile-3</code> is the two-column "Stars Solid" layout with
+a dashed sidebar border, <code>profile-4</code> is the classic
+"Curriculum Vitae (CV)" layout, <code>profile-5</code> is the
+"Structured CV" layout with a tinted summary box and table,
+<code>profile-6</code> is the "Venture" timeline layout, and
+<code>profile-7</code> is the "Software Engineer Timeline (Exact)" boxed
+table with the TikZ timeline. regenerate a variant by copying the base
+file and swapping the font block. for <code>profile-1</code> to
+<code>profile-6</code> that is these two lines:</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode latex"><code class="sourceCode latex"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="bu">\usepackage</span>{<span class="ex">helvet</span>}</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">\renewcommand</span>{<span class="ex">\familydefault</span>}{<span class="fu">\sfdefault</span>}</span></code></pre></div>
+<p>for <code>profile-7</code> the base block is a single line, since its
+template is a serif design:</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode latex"><code class="sourceCode latex"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="bu">\usepackage</span>{<span class="ex">mathptmx</span>} <span class="co">% Times New Roman style font</span></span></code></pre></div>
+<p>for the variant block:</p>
+<table align="center">
+  <tr><td><strong>cambria</strong></td><td><code>\usepackage{caladea}</code></td></tr>
+  <tr><td><strong>lato</strong></td><td><code>\usepackage{lato}</code> plus <code>\renewcommand{\familydefault}{\sfdefault}</code></td></tr>
+  <tr><td><strong>garamond</strong></td><td><code>\usepackage{ebgaramond}</code></td></tr>
+  <tr><td><strong>source sans pro</strong></td><td><code>\usepackage{sourcesanspro}</code> plus the <code>\sfdefault</code> line</td></tr>
+  <tr><td><strong>georgia</strong></td><td><code>\usepackage{gelasio}</code></td></tr>
+</table>
+
+<p>cambria and georgia are not installed on this machine, so their
+metric compatible tex live clones are used, caladea and gelasio. they
+match the originals in width and proportion, not pixel for pixel. for
+the genuine fonts, install them and compile with xelatex:</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">xelatex</span> document.tex   <span class="co"># with \usepackage{fontspec} and \setmainfont{Cambria}</span></span></code></pre></div>
+<p>keep the sans variants on <code>\sfdefault</code> and the serif
+variants, cambria, garamond and georgia, on the default roman
+family.</p>
+<h2 id="5-verify-without-opening-a-viewer">5. verify without opening a
+viewer</h2>
+<p>ghostscript does the checking:</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># page count</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">gs</span> <span class="at">-dNODISPLAY</span> <span class="at">-dNOSAFER</span> <span class="dt">\</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>   <span class="at">-c</span> <span class="st">&quot;(file.pdf) (r) file runpdfbegin pdfpagecount == quit&quot;</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="co"># extracted text, confirms content actually made it into the pdf</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a><span class="fu">gs</span> <span class="at">-q</span> <span class="at">-dNOPAUSE</span> <span class="at">-dBATCH</span> <span class="at">-sDEVICE</span><span class="op">=</span>txtwrite <span class="at">-o</span> out.txt file.pdf</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a><span class="co"># render page 1 to png for a visual check</span></span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a><span class="fu">gs</span> <span class="at">-q</span> <span class="at">-dNOPAUSE</span> <span class="at">-dBATCH</span> <span class="at">-dFirstPage</span><span class="op">=</span>1 <span class="at">-dLastPage</span><span class="op">=</span>1 <span class="dt">\</span></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>   <span class="at">-sDEVICE</span><span class="op">=</span>png16m <span class="at">-r100</span> <span class="at">-o</span> page1.png file.pdf</span></code></pre></div>
+<p>a clean build means zero lines starting with <code>!</code> in the
+log, and ideally no <code>LaTeX Warning</code> or
+<code>Overfull \hbox</code> lines.</p>
+<h2 id="6-clean-up-build-artefacts">6. clean up build artefacts</h2>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">rm</span> <span class="at">-f</span> <span class="pp">*</span>.aux <span class="pp">*</span>.log <span class="pp">*</span>.out <span class="pp">*</span>.toc</span></code></pre></div>
+<p>these are never committed. if you forget, they appear as untracked
+files and must not be staged.</p>
+<h2 id="7-relationship-to-the-site">7. relationship to the site</h2>
+<p><code>_config.yml</code> excludes every <code>.tex</code> source, so
+github pages publishes only the pdfs. push the rebuilt pdf alongside the
+<code>.tex</code>, or the download link keeps serving the old one:</p>
+<p><a
+href="https://zuck30.github.io/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf">https://zuck30.github.io/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf</a></p>
+<h2 id="8-troubleshooting">8. troubleshooting</h2>
+<table align="center">
+  <tr><td><strong>symptom</strong></td><td><strong>cause and fix</strong></td></tr>
+  <tr><td><code>Page 1 of ??</code> in the footer</td><td>only one pass ran, run it three times</td></tr>
+  <tr><td>empty table of contents</td><td>same cause, <code>.toc</code> is written on pass 1</td></tr>
+  <tr><td><code>Undefined control sequence</code> on <code>\faMobileAlt</code></td><td>that icon does not exist in this fontawesome5, use <code>\faMobile</code></td></tr>
+  <tr><td>text vanishing across pages</td><td>malformed tcolorbox key such as <code>title={..]}</code>, use <code>title={{..}}</code></td></tr>
+  <tr><td><code>There's no line here to end</code></td><td>a <code>\\</code> immediately after <code>\end{center}</code></td></tr>
+  <tr><td>font not loadable</td><td>font package missing from tex live, check <code>kpsewhich name.sty</code></td></tr>
+  <tr><td>overfull hbox on long urls</td><td>accept it, or add <code>\setlength{\emergencystretch}{1.5em}</code></td></tr>
+  <tr><td>site still shows the old pdf</td><td>pdf not committed or pushed, or github pages has not finished deploying</td></tr>
+</table>
+
+        </article>
+
+        <div class="sep"></div>
+
+
+        <h2 class="section-title">Let&rsquo;s connect</h2>
+        <div class="sep"></div>
+
+        <div class="connect reveal">
+            <p class="connect-note">Find me on these platforms</p>
+            <div class="connect-list">
+                <a class="connect-link" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="connect-link" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="connect-link" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="connect-link" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="connect-link" href="mailto:mwalyangashadrack@gmail.com">Mail</a>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <footer class="site-footer">
+            <span>&copy; 2026 Sheddy.</span>
+            <span class="foot-hand">stay curious</span>
+        </footer>
+    </div>
+
+    <audio id="audio" preload="none">
+        <source src="audio/Beyond_the_Bullet_Points__Unpacking_a_Young_Technologist_s_Self-Driven_Journey_from_Tanzania_to_Tech.m4a" type="audio/mp4" />
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

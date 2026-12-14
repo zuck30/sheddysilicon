@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A collection of poems by shadrackovsky (Sheddysilicon), with verses on love, longing, memory, and the people who shape us." />
+    <meta name="author" content="Shadrack" />
+    <meta property="og:title" content="Poetry | Sheddysilicon" />
+    <meta property="og:description" content="Small rooms built out of longing, wonder, and the ordinary." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sheddysilicon.netlify.app/poetry.html" />
+    <meta property="og:image" content="images/profile.jpeg" />
+    <title>Poetry</title>
+
+    <link rel="icon" type="image/png" sizes="32x32" href="images/sheddy.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="px-cat" aria-hidden="true">
+        <svg viewBox="0 0 16 16">
+            <g fill="currentColor">
+                <rect x="4" y="1" width="1" height="2" />
+                <rect x="8" y="1" width="1" height="2" />
+                <rect x="3" y="2" width="7" height="1" />
+                <rect x="2" y="3" width="9" height="4" />
+                <rect x="3" y="7" width="7" height="5" />
+                <rect x="11" y="6" width="1" height="3" />
+                <rect x="12" y="8" width="1" height="2" />
+                <rect x="10" y="9" width="2" height="1" />
+                <rect x="4" y="12" width="2" height="1" />
+                <rect x="7" y="12" width="2" height="1" />
+            </g>
+            <g fill="var(--bg)">
+                <rect x="4" y="4" width="1" height="1" />
+                <rect x="7" y="4" width="1" height="1" />
+            </g>
+        </svg>
+    </div>
+
+    <div class="page-frame">
+        <!-- ============ Header ============ -->
+        <header class="site-head">
+            <div class="head-left">
+                <div class="avatar-frame">
+                    <img src="assets/laptop-neon-for-card-background-removed.webp" alt="Shadrack" width="90" height="90" />
+                </div>
+                <div class="head-meta">
+                    <span class="flag" role="img" aria-label="Tanzania"></span>
+                    <div>
+                        <h1 class="head-name">Sheddysilicon</h1>
+                        <span class="head-tagline">computer engineer • developer • creator</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="head-actions">
+                <div class="head-tools">
+                    <button class="icon-btn" id="musicBtn" aria-label="Play background music">
+                        <img class="icon-sound-off" src="assets/icons/flaticon/sound-off.png" alt="" />
+                        <img class="icon-sound-on" src="assets/icons/flaticon/sound-on.png" alt="" />
+                    </button>
+                    <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+                        <img class="icon-theme-dark" src="assets/icons/flaticon/theme-dark.png" alt="" />
+                        <img class="icon-theme-light" src="assets/icons/flaticon/theme-light.png" alt="" />
+                    </button>
+                </div>
+
+                <div class="follow-wrap">
+                    <span class="follow-label">follow me</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 4c6 1 11 5 12 13" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 14l3 4 4-2" />
+                    </svg>
+                </div>
+
+                <div class="head-socials">
+                    <a class="social-btn" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" /></svg>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ============ Nav ============ -->
+                <nav class="nav-row" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="blog.html" class="nav-link">Blog</a>
+            <a href="poetry.html" class="nav-link active">Poetry</a>
+            <a href="setup.html" class="nav-link">Setup</a>
+            <a href="roadmap.html" class="nav-link">Roadmap</a>
+        </nav>
+
+        <div class="sep"></div>
+
+        <section class="intro reveal">
+            <span class="intro-lead">Poetry.</span>
+            <p>
+                Small rooms built out of longing, wonder, and the ordinary. These are the poems
+                I keep returning to. Read them slowly and stay a while.
+            </p>
+        </section>
+
+        <div class="sep"></div>
+
+        <div class="poem-toc-wrap" id="poem-contents">
+            <div class="poem-toc-head">
+                <span class="poem-toc-label">Table of Contents</span>
+                <span class="poem-toc-meta">14 poems &middot; selected &middot; 2021&ndash;2026</span>
+            </div>
+            <nav class="poem-toc" aria-label="Poems">
+                <a class="poem-toc-link" href="#are-you-that-cute">Are You That Cute</a>
+                <a class="poem-toc-link" href="#butterfly">Butterfly, Because You Are Far From Me</a>
+                <a class="poem-toc-link" href="#deja-vu">Deja Vu</a>
+                <a class="poem-toc-link" href="#happy-hour">Happy Hour</a>
+                <a class="poem-toc-link" href="#good-morning">Good Morning</a>
+                <a class="poem-toc-link" href="#how-could-i-not">How Could I Not?</a>
+                <a class="poem-toc-link" href="#i-love-everything">I Love Everything</a>
+                <a class="poem-toc-link" href="#im-dreaming-im-kissing-you">I’m Dreaming I’m Kissing You</a>
+                <a class="poem-toc-link" href="#woman-you">Woman You</a>
+                <a class="poem-toc-link" href="#pookie-perhaps-god-made-you-of-roses">Pookie, Perhaps God Made You of Roses</a>
+                <a class="poem-toc-link" href="#she-was-smelling-of-aroma">She Was Smelling Of Aroma</a>
+                <a class="poem-toc-link" href="#she-was-soft">She Was Soft</a>
+                <a class="poem-toc-link" href="#so-silly-so-drunken-of-me">So Silly, So Drunken of Me</a>
+                <a class="poem-toc-link" href="#your-eyes-are-bigger-like-the-stars">Your Eyes Are Bigger Like the Stars</a>
+            </nav>
+        </div>
+
+        <div class="sep"></div>
+
+        <div class="poems">
+            <article class="poem reveal" id="are-you-that-cute">
+                <header class="poem-head">
+                    <span class="poem-index">01</span>
+                    <h3 class="poem-title">Are You That Cute</h3>
+                <p class="poem-note">Written while listening to “Beanie” by Chezile.</p>
+                </header>
+                <div class="poem-body">
+                    <p>Are you that cute<br>or you’re the face of chamomile petals?</p>
+<p>I love you without knowing how and why.<br>You came into my life while I was looking for no one,<br>when I had reserved my love for the one.</p>
+<p>My dear, we have just met,<br>You’ve got to witness the sweetness of me,<br>And me, the tenderness of you,<br>I’m still longing to hear your voice,<br>to put me to sleep so I only dream of you.</p>
+<p>My foggy mind is lighter at the thought that you’re mine,<br>I will write your name on the island’s sand,<br>and draw a circle with our daughter’s name inside too,<br>For she will follow your cuteness and inherit your mind and<br>your hair too.</p>
+<p>At night me, you and our kids are singing at the table,<br>For we’ll be celebrating your braveness and my name.<br>I will kiss you three times on your left fluffy cheek,<br>Five on your right, hundred on your forehead cute as peacock,<br>I’ll kiss you every time on the back of your palms,<br>And infinite times on your honey lips.</p>
+<p>Stay a little longer in my dreams,<br>my love for this boy is only a dreamer.<br>Don’t let me wake up, still tasting your name.</p>
+<p>So tell me mama, are you that cute<br>or you’re the face of chamomile petals?</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="butterfly">
+                <header class="poem-head">
+                    <span class="poem-index">02</span>
+                    <h3 class="poem-title">Butterfly, Because You Are Far From Me</h3>
+                </header>
+                <div class="poem-body">
+                    <p>Butterfly, because you are far from me,<br>Your absence troubles me,<br>I feel unsettled and alone.<br>I remember you as you were,<br>In the last week we spent together.<br>With your cute glasses,<br>A single word and a smile from you,<br>Was enough to light up my day.<br>You were tall and strong,<br>With burning eyes and a voice like honey.<br>Now, only your memories remain,<br>Only your memories remain.<br>If you ever forget me,<br>I want you to know one thing:<br>Gradually, my love will fade,<br>Little by little, day by day.<br>Don’t look for me then,<br>For I will have left to seek another land,<br>To start anew, with new roots and new arms.<br>And yet, my heart still aches,<br>With the knowledge that I cannot keep a butterfly.<br>But for a moment, I thrilled,<br>At the thought that you were mine.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="deja-vu">
+                <header class="poem-head">
+                    <span class="poem-index">03</span>
+                    <h3 class="poem-title">Deja Vu</h3>
+                </header>
+                <div class="poem-body">
+                    <p>When I look at your eyes,<br>I become shy,<br>Seems like someone I’ve known before.<br>I don’t know, is this love at first sight?<br>How can it be when your eyes give deja vu,</p>
+<p>Are we reincarnated? Were you a part of my past story,<br>What are you?</p>
+<p>Even if we don’t talk, looking at you,<br>Without you noticing from a far distance<br>Gives me hope, maybe someday,<br>My heart will ease and, We’ll talk together,<br>We’ll walk together, We’ll laugh and watch cinema together,<br>So, I’ll be falling in love with you each and every second.</p>
+<p>I’ll fall in love with you while I’m in the kitchen cooking,<br>I’ll fall in love with you while we’re in the bathroom washing,<br>I’ll fall in love with you while<br>We joke, We talk,<br>While getting drunk and let whiskies talk,<br>I’ll fall in love with your troubles,<br>I’ll fall in love with you while I’m outside chopping wood to<br>burn us hot.</p>
+<p>Your skin my love, your lips my love,<br>Your hair my love, your eyes my love.<br>I fell in love with your beauty, my love.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="happy-hour">
+                <header class="poem-head">
+                    <span class="poem-index">04</span>
+                    <h3 class="poem-title">Happy Hour</h3>
+                </header>
+                <div class="poem-body">
+                    <p>It was a happy hour for me,<br>Our souls mingled.<br>And we talked and talked till dawn.</p>
+<p>It was a happy hour,<br>It was a lot funny. I couldn’t talk but listen to your sweet<br>voice.</p>
+<p>I love when your eyes catch mine and we have nothing<br>to say to each other so we freeze and laugh.</p>
+<p>Not just your pretty face, I love that you are pretty smart too.<br>Lovely. My dear you are lovely.</p>
+<p>I love that high is your default being that you don’t need<br>alcohol to say dumb stuff,<br>I love that you know what you want, the exact color, the exact<br>amount.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="good-morning">
+                <header class="poem-head">
+                    <span class="poem-index">05</span>
+                    <h3 class="poem-title">Good Morning</h3>
+                </header>
+                <div class="poem-body">
+                    <p>The weather is cool<br>Good morning<br>And the wind is cold<br>The frogs are shouting<br>And the trees are singing.</p>
+<p>The lights are all on<br>And the sky’s clear<br>The stars are shining<br>And everything is still.</p>
+<p>It’s early A.M in the morning</p>
+<p>And my mind is clear and free<br>The new day has just begun<br>And I’m going to have a blessed day.</p>
+<p>Good morning</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="how-could-i-not">
+                <header class="poem-head">
+                    <span class="poem-index">06</span>
+                    <h3 class="poem-title">How Could I Not?</h3>
+                </header>
+                <div class="poem-body">
+                    <p>How could I not love her hair,<br>So long and shining.<br>How could I not love her eyes,<br>So bright and luminous.<br>How could I not love her skin,<br>So fair and creamy.</p>
+<p>Come to my life, Come to my life,<br>And Bring me joy, solitude and sadness.<br>Come to my life so you’d bring me<br>lies and truths for I need them both.</p>
+<p>Love is like me and her both miserable,<br>Oh my dear come quickly, come with volcanos.</p>
+<p>For I belong to three little things.<br>Her name, Her soul, Her kisses.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="i-love-everything">
+                <header class="poem-head">
+                    <span class="poem-index">07</span>
+                    <h3 class="poem-title">I Love Everything</h3>
+                </header>
+                <div class="poem-body">
+                    <p>I love everything about myself<br>Oh and I love coffee, I love my grandma, I love my grandpa.<br>I love my mom, I love my brothers<br>I love my sisters, I love my uncles,</p>
+<p>I love my aunties, I love my nieces, I love my nephews, I love<br>my cousins,<br>I love my friends, I love my whole family.</p>
+<p>I love my computer, I love my monitor oh I love my desk<br>I love food, I love cars, I love long drive journeys and ooh<br>I love nature so bad. I love roads I love gaming I love my<br>notebooks,<br>I love my perfumes I love my pens, and ooh I love my<br>keyboards.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="im-dreaming-im-kissing-you">
+                <header class="poem-head">
+                    <span class="poem-index">08</span>
+                    <h3 class="poem-title">I’m Dreaming I’m Kissing You</h3>
+                </header>
+                <div class="poem-body">
+                    <p>I’m dreaming I’m kissing you.<br>I’m dreaming I’m kissing you.<br>Kissing you on your forehead,<br>Kissing you on your chin,<br>Kissing you on your soft pumpkin breasts,<br>Kissing those soft lips,<br>I’m dreaming I’m cuddling<br>Your tiny beautiful body,<br>Your innocent pretty face<br>And beautiful faith, God.<br>I’m dreaming that you’re mine,<br>That you’ll take only my kisses,<br>And Nobody else’s.<br>I’m dreaming that all parts<br>Of me are parts of you.<br>Oh, Why Did God make<br>You this Beautiful?</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="woman-you">
+                <header class="poem-head">
+                    <span class="poem-index">09</span>
+                    <h3 class="poem-title">Woman You</h3>
+                </header>
+                <div class="poem-body">
+                    <p>Woman you.</p>
+<p>Grab my arms and say you love me too,<br>For I am a simple man yet a fool.</p>
+<p>I feel your eyes,<br>The density of your eyes.<br>For I am a prisoner<br>Of the volume of your hair.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="pookie-perhaps-god-made-you-of-roses">
+                <header class="poem-head">
+                    <span class="poem-index">10</span>
+                    <h3 class="poem-title">Pookie, Perhaps God Made You of Roses</h3>
+                </header>
+                <div class="poem-body">
+                    <p>Pookie, perhaps God made you of roses,<br>and your body is the petal,<br>you blossom in red, Pookie.<br>Or perhaps God made you of camomile flowers,<br>and your body is my tea for I need it to write sweet lines.<br>Pookie, I can write sweet lines right now, for example:</p>
+<p>Your voice is calm and it soothes my foggy mind<br>like the night breeze softens a broken man at the beach,<br>and your hands are soft like fur,<br>for they were made to belong to your Pookie.</p>
+<p>At night when we tell each other stories,<br>I’ll kiss your forehead a hundred times,<br>and on your chubby cheeks as you may wish,<br>on your lips infinite times ’cause your lips turn sour wine sweet.</p>
+<p>Pookie, to be loved by you is the same<br>as to sleep like a baby,<br>’cause babies fall asleep everywhere<br>that’s how I want to touch your soul.<br>A soul never forgets the other half that made it whole.</p>
+<p>You the toothpaste, I the toothbrush,<br>for we belong in pairs.</p>
+<p>Pookie Carrot Butterfly,<br>Winkle winkle jambo jambo,<br>I love those mermaid braids on. . .<br>left unfinished because some love<br>is too big for the last line of a page</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="she-was-smelling-of-aroma">
+                <header class="poem-head">
+                    <span class="poem-index">11</span>
+                    <h3 class="poem-title">She Was Smelling Of Aroma</h3>
+                <p class="poem-note">Written on Libre Office while listening to Spotify.</p>
+                </header>
+                <div class="poem-body">
+                    <p>Her lips were too red like raspberry,<br>Red and they deserved my long kisses.</p>
+<p>We talked and time ceased to exist,<br>yet I craved for more minutes,<br>and Her hands smelled of aroma too.<br>I was drunk with her face and scent.<br>With Her it just came too easily,<br>I didn’t push or pull, She did not do anything too,<br>our interaction was like electricity in a battery.</p>
+<p>She touched my two hands,<br>I swear She did that, O Yes,<br>She spilled aroma in them,<br>and she looked at my face,<br>and I looked at hers.</p>
+<p>She asked me “How does that smell?”<br>I said “It smells of Rosemary,<br>just like how you smell.”</p>
+<p>O she was so sweet,<br>O my God I was so in love.<br>Her voice was enough for my heart,<br>because I think she might be coming<br>from a world that utters my spirit.<br>She wasn’t just that beautiful,<br>She was the face of a Cherubim Angel.<br>Cherubim I say.</p>
+<p>She was still like a candle,<br>Her eyes were like a beautiful bird’s eyes.<br>She did not talk much,<br>yet we exchanged a lot.</p>
+<p>I sent her a signal across her absent eyes,<br>yet she still replied.<br>O She was careful too,<br>Her face was full of smiles.</p>
+<p>God, she was a beautiful woman,<br>She was that type of woman<br>that deserves poems.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="she-was-soft">
+                <header class="poem-head">
+                    <span class="poem-index">12</span>
+                    <h3 class="poem-title">She Was Soft</h3>
+                </header>
+                <div class="poem-body">
+                    <p>Soft skin,<br>She was soft.<br>Soft chin,<br>Soft thighs,<br>Soft chest,<br>Soft eyes,<br>Soft hair,<br>Soft voice,<br>Soft heart,<br>Soft rose petal lips that trembled at her touch,<br>her smile and scent made me pause,<br>I loved her more than I loved my own skin.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="so-silly-so-drunken-of-me">
+                <header class="poem-head">
+                    <span class="poem-index">13</span>
+                    <h3 class="poem-title">So Silly, So Drunken of Me</h3>
+                <p class="poem-note">To romanticizing everything.</p>
+                </header>
+                <div class="poem-body">
+                    <p>So silly, so drunken of me,<br>to think I could have you, stranger.</p>
+<p>Cold rain is raining on my heart,<br>and I know what that is.<br>If I’m mad, I’m mad at myself.</p>
+<p>How silly, how drunken of me<br>to think I could have you, stranger.</p>
+<p>Stranger, I can write the sweetest lines today.<br>For example,</p>
+<p>I crave your blueberry eyes,<br>your pumpkin breasts, your chocolate skin,<br>and all the fine gowns that you wear.<br>I crave you in glasses,<br>I crave you in red,<br>I crave you in black.</p>
+<p>Stranger, I know your voice is fire<br>and mine is water.<br>I dream of you;<br>I know you might not dream of me too.</p>
+<p>My soul is not satisfied,<br>for I long to touch your hands<br>to hold them so tight<br>that your hands and mine<br>are our hands.</p>
+<p>I want to drink from your strange lips,<br>because your lips turn sour wine sweet.</p>
+<p>Who are you?<br>Who are you, stranger?<br>You’re like melancholy<br>born from the things<br>that fill my void.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+            <article class="poem reveal" id="your-eyes-are-bigger-like-the-stars">
+                <header class="poem-head">
+                    <span class="poem-index">14</span>
+                    <h3 class="poem-title">Your Eyes Are Bigger Like the Stars</h3>
+                </header>
+                <div class="poem-body">
+                    <p>Your eyes are bigger<br>like the stars I stare at night,<br>Your lips shine like the sun<br>that gives us light</p>
+<p>I want to sing your name:<br>When I say I love you<br>It’s not like other men</p>
+<p>The closer we become<br>I feel something deeper than love,<br>Something my soul couldn’t comprehend.</p>
+<p>At night let’s make love until we scream,<br>And in the morning when we wake up as the sun<br>kisses the moon, my lips are collapsing with yours.</p>
+                </div>
+                <a class="poem-back" href="#poem-contents">Back to contents <span aria-hidden="true">&uarr;</span></a>
+            </article>
+        </div>
+
+        <div class="sep"></div>
+
+        <h2 class="section-title">Let&rsquo;s connect</h2>
+        <div class="sep"></div>
+
+        <div class="connect reveal">
+            <p class="connect-note">Find me on these platforms</p>
+            <div class="connect-list">
+                <a class="connect-link" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="connect-link" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="connect-link" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="connect-link" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="connect-link" href="mailto:mwalyangashadrack@gmail.com">Mail</a>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <footer class="site-footer">
+            <span>&copy; 2026 Sheddy.</span>
+            <span class="foot-hand">stay curious</span>
+        </footer>
+    </div>
+
+    <audio id="audio" preload="none">
+        <source src="audio/Beyond_the_Bullet_Points__Unpacking_a_Young_Technologist_s_Self-Driven_Journey_from_Tanzania_to_Tech.m4a" type="audio/mp4" />
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,264 +1,242 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Learn more about Shadrack, a passionate software engineer focused on building elegant, efficient, and user-centric web solutions.">
-    <meta name="author" content="Shadrack">
-    <meta property="og:title" content="About Shadrack | CodeWithSheddy Software Engineer">
-    <meta property="og:description" content="Discover my journey, skills as a software engineer.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://codewithsheddy.netlify.app/about.html">
-    <meta property="og:image" content="https://www.yourwebsite.com/images/og-about-image.jpg">
+    <meta name="description" content="Learn more about Shadrack, a passionate software engineer focused on building elegant, efficient, and user-centric web solutions." />
+    <meta name="author" content="Shadrack" />
+    <meta property="og:title" content="About Sheddy | Sheddysilicon" />
+    <meta property="og:description" content="Discover my journey and skills as a software engineer." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sheddysilicon.netlify.app/about.html" />
+    <meta property="og:image" content="images/profile.jpeg" />
     <title>About Sheddy</title>
 
- <script src="https://cdn.tailwindcss.com" defer></script>
-    <link rel="icon" type="image/png" sizes="32x32" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyofyNYiwBsJ7aX9NkStztx-xi-1tMAs8EAA&s">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-          integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA=="
-          crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/sheddy.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
 
-
-<body data-theme="dark" class="relative">
-    <!-- Loading Overlay -->
-    <div class="loading-overlay" id="loadingOverlay">
-        <div class="loading-spinner"></div>
+<body>
+    <div class="px-cat" aria-hidden="true">
+        <svg viewBox="0 0 16 16">
+            <g fill="currentColor">
+                <rect x="4" y="1" width="1" height="2" />
+                <rect x="8" y="1" width="1" height="2" />
+                <rect x="3" y="2" width="7" height="1" />
+                <rect x="2" y="3" width="9" height="4" />
+                <rect x="3" y="7" width="7" height="5" />
+                <rect x="11" y="6" width="1" height="3" />
+                <rect x="12" y="8" width="1" height="2" />
+                <rect x="10" y="9" width="2" height="1" />
+                <rect x="4" y="12" width="2" height="1" />
+                <rect x="7" y="12" width="2" height="1" />
+            </g>
+            <g fill="var(--bg)">
+                <rect x="4" y="4" width="1" height="1" />
+                <rect x="7" y="4" width="1" height="1" />
+            </g>
+        </svg>
     </div>
 
-    <!-- Scroll Progress Indicator -->
-    <div class="scroll-indicator">
-        <div class="scroll-progress" id="scrollProgress"></div>
-    </div>
-
-    <!-- Animated Background -->
-    <div class="animated-bg">
-        <div class="floating-shapes" id="floatingShapes"></div>
-    </div>
-
-    <!-- Floating Images Background -->
-    <div class="floating-images" id="floatingImages"></div>
-
-       <!-- Enhanced Navbar -->
-<nav class="navbar glass-intense" id="navbar">
-    <div class="flex items-center gap-6 navbar-content">
-        <!-- Logo -->
-        <a href="#" class="nav-item">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyofyNYiwBsJ7aX9NkStztx-xi-1tMAs8EAA&s" 
-                 alt="Logo" 
-                 loading="lazy"
-                 class="w-12 h-12 rounded-full border-2 border-primary transition-all duration-300 hover:scale-110">
-        </a>
-        
-        <!-- Hamburger Menu Toggle -->
-        <button class="hamburger" id="hamburger">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <!-- Navigation Menu -->
-        <div class="nav-menu" id="navMenu">
-            <!-- Navigation Items -->
-            <a href="index.html" class="nav-item active">
-                <i class="fas fa-home"></i>
-                <span>Home</span>
-            </a>
-            
-            <a href="about.html" class="nav-item">
-                <i class="fas fa-user"></i>
-                <span>About</span>
-            </a>
-            
-            <a href="setup.html" class="nav-item">
-                <i class="fas fa-desktop"></i>
-                <span>Setup</span>
-            </a>
-            
-            <a href="roadmap.html" class="nav-item">
-                <i class="fas fa-route"></i>
-                <span>Roadmap</span>
-            </a>
-            
-            <!-- Enhanced Audio Player -->
-            <div class="audio-player">
-                <button class="play-btn" id="playBtn">
-                    <i class="fas fa-play"></i>
-                </button>
-                <div class="audio-info">
-                    <div class="audio-title">My Journey</div>
-                    <div class="audio-progress">
-                        <div class="audio-progress-bar" id="progressBar"></div>
+    <div class="page-frame">
+        <!-- ============ Header ============ -->
+        <header class="site-head">
+            <div class="head-left">
+                <div class="avatar-frame">
+                    <img src="assets/laptop-neon-for-card-background-removed.webp" alt="Shadrack" width="90" height="90" />
+                </div>
+                <div class="head-meta">
+                    <span class="flag" role="img" aria-label="Tanzania"></span>
+                    <div>
+                        <h1 class="head-name">Sheddysilicon</h1>
+                        <span class="head-tagline">computer engineer • developer • creator</span>
                     </div>
                 </div>
             </div>
-            
-            <!-- Enhanced Theme Toggle -->
-            <button class="nav-item theme-toggle" id="themeToggle">
-                <i class="fas fa-sun"></i>
-                <span>Theme</span>
-            </button>
-        </div>
-    </div>
-</nav>
 
-<!-- Hidden Audio Element -->
-<audio id="audio" preload="none">
-    <source src="/audio/Beyond_the_Bullet_Points__Unpacking_a_Young_Technologist_s_Self-Driven_Journey_from_Tanzania_to_Tech.m4a" type="audio/mpeg">
-    Your browser does not support the audio element.
-</audio>
-    <!-- Main Content -->
-    <main class="min-h-screen pt-32 pb-16 px-4 max-w-6xl mx-auto">
-        <!-- Hero Section -->
-        <section class="hero-content glass rounded-3xl mb-16 animate-fade-in">
-            <h1 class="hero-title">My Journey</h1>
-            <p class="hero-description">
-            Crafting elegant, efficient, and user centric software & Data solutions.
+            <div class="head-actions">
+                <div class="head-tools">
+                    <button class="icon-btn" id="musicBtn" aria-label="Play background music">
+                        <img class="icon-sound-off" src="assets/icons/flaticon/sound-off.png" alt="" />
+                        <img class="icon-sound-on" src="assets/icons/flaticon/sound-on.png" alt="" />
+                    </button>
+                    <button class="icon-btn" id="themeToggle" aria-label="Toggle theme">
+                        <img class="icon-theme-dark" src="assets/icons/flaticon/theme-dark.png" alt="" />
+                        <img class="icon-theme-light" src="assets/icons/flaticon/theme-light.png" alt="" />
+                    </button>
+                </div>
+
+                <div class="follow-wrap">
+                    <span class="follow-label">follow me</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 4c6 1 11 5 12 13" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 14l3 4 4-2" />
+                    </svg>
+                </div>
+
+                <div class="head-socials">
+                    <a class="social-btn" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" /></svg>
+                    </a>
+                    <a class="social-btn" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" /></svg>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- ============ Nav ============ -->
+                <nav class="nav-row" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link active">About</a>
+            <a href="blog.html" class="nav-link">Blog</a>
+            <a href="poetry.html" class="nav-link">Poetry</a>
+            <a href="setup.html" class="nav-link">Setup</a>
+            <a href="roadmap.html" class="nav-link">Roadmap</a>
+        </nav>
+
+        <div class="sep"></div>
+
+        <!-- ============ Intro ============ -->
+        <section class="intro reveal">
+            <span class="intro-lead">My journey into technology.</span>
+            <p>
+                Crafting elegant, efficient, and user-centric software &amp; data solutions,
+                one project at a time.
             </p>
         </section>
 
-        <!-- About Content -->
-        <div class="grid md:grid-cols-3 gap-12 md:gap-16 items-start">
-            <!-- Profile Section -->
-            <div class="md:col-span-1 flex flex-col items-center sticky top-40 animate-fade-in-up">
-                <div class="relative group mb-8">
-                    <img src="images/profile.jpeg"
-                         alt="Shadrack at workstation"
-                         class="profile-image grayscale group-hover:grayscale-0 transition-all duration-500"
-                         loading="lazy">
-                    <div class="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-300 rounded-full"></div>
-                </div>
+        <div class="sep"></div>
 
-                <div class="text-center space-y-4">
-                    <h3 class="text-2xl font-semibold text-theme-text">Shadrack T. John Mwalyanga (zuck30) .</h3>
-                    <p class="text-lg text-theme-text opacity-75">Software & ML Engineer</p>
-                    <p class="text-sm text-theme-text opacity-60">@sheddysilicon</p>
-                    <div class="flex justify-center gap-4 text-theme-text text-2xl mt-4">
-                        <a href="setup.html" class="social-link" aria-label="View setup">
-                            <i class="fas fa-desktop"></i>
-                        </a>
-                        <a href="https://github.com/zuck30" target="_blank" class="social-link" aria-label="GitHub profile" rel="noopener noreferrer">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" class="social-link" aria-label="LinkedIn profile" rel="noopener noreferrer">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                    </div>
-                </div>
+        <!-- ============ Profile ============ -->
+        <div class="profile-band reveal">
+            <div class="avatar-frame">
+                <img src="assets/laptop-neon-for-card-background-removed.webp" alt="Shadrack at his workstation" width="64" height="64" />
             </div>
-
-            <!-- Content Sections -->
-            <div class="md:col-span-2 space-y-12">
-                <!-- Journey Section -->
-                <section class="content-section animate-fade-in-right">
-                    <h2 class="section-title">A Little About My Journey</h2>
-                    <p class="text-lg leading-relaxed text-theme-text opacity-90 mb-6">
-                        My passion for technology wasn't born from childhood access, but a canon event Hahaha. I didn't grow up with a computer in my room until my lovely grandmother bought me my first one when I joined college. I've built this journey piece by piece, brick by brick, fueled by <strong class="text-primary">long nights</strong>, <strong class="text-primary">insatiable curiosity</strong>, and a genuine love for understanding how things work. I'm currently a 4th year Computer Engineering student at UDOM.
-                    </p>
-                    <p class="text-lg leading-relaxed text-theme-text opacity-90">
-                        I see Computer & Software engineering as more than just writing code; it's about <strong class="text-primary">solving real problems</strong> and making digital experiences feel <strong class="text-primary">smooth, fast, and genuinely useful</strong>. I have a keen eye for performance, robust structure, and elegant aesthetics. Every detail matters to me because I believe in building things that people actually enjoy using, fostering a blend of functionality and beautiful design.
-                    </p>
-                </section>
-
-                <!-- Competencies Section -->
-                <section class="content-section animate-fade-in-right delay-200">
-                    <h2 class="section-title">My Core Competencies</h2>
-                    <div class="grid gap-6 mt-6 text-theme-text opacity-90 text-lg">
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <span>Full-stack Web Development (Tailwind CSS, Vanilla.js, React.js, PHP, MySQL, Sass)</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <span>Python and Data Science (Streamlit, Pandas, NumPy, Matplotlib,Seaborn, Sklearn, Machine Learning Libraries Like PyTorch)</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <span>IoT, System design, APIs, Backend Architecture.</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <span>Wrappers & MCPs</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <span>Proficient in C++ for System Level Programming</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-check"></i>
-                            </div>
-                            <span>UI/UX Principles and User Centric Design</span>
-                        </div>
-                    </div>
-                    <p class="text-sm text-theme-text opacity-70 mt-6 italic">
-                        <i class="fas fa-info-circle mr-2"></i> My formal education at UDOM (CIVE) and internship at Azampay & Amecore have further honed my skills in building robust, scalable systems.
-                    </p>
-                </section>
-
-                <!-- Workspace Section -->
-                <section class="content-section animate-fade-in-right delay-400">
-                    <h2 class="section-title">My Workspace & Approach</h2>
-                    <div class="grid gap-6 mt-6 text-theme-text opacity-90 text-lg">
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-laptop"></i>
-                            </div>
-                            <span>My laptop and monitor: Essential daily tools for creation.</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-book-open"></i>
-                            </div>
-                            <span>A Notebook: Always close for sketching ideas and solutions.</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-mug-hot"></i>
-                            </div>
-                            <span>Fueling creativity: Perpetually on coffee ☕☕ to keep ideas flowing.</span>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">
-                                <i class="fas fa-moon"></i>
-                            </div>
-                            <span>I Often finding my best work during late nights with my cozy playlists.</span>
-                        </div>
-                    </div>
-                    <p class="text-sm text-theme-text opacity-70 mt-6 italic">
-                        <i class="fas fa-lightbulb mr-2"></i> 
-                        I'm ready. I've been building in the dark. Now it's time.
-                    </p>
-                </section>
+            <div>
+                <div class="band-name">Shadrack Timothy John Mwalyanga</div>
+                <div class="band-sub">Software &amp; ML Engineer · @sheddysilicon</div>
             </div>
         </div>
-    </main>
 
-    <!-- Enhanced Footer -->
-    <footer class="footer">
-        <div class="text-center space-y-4">
-            <p class="text-lg font-semibold tracking-wider">Stay Curious & Keep Building</p>
-            <p class="text-sm text-muted">© 2026 Sheddy. All rights reserved.</p>
-            <div class="flex justify-center items-center gap-6 text-xs mt-4">
-                <a href="#" class="hover:text-primary transition-colors duration-300">Privacy Policy</a>
-                <span class="text-muted">•</span>
-                <a href="#" class="hover:text-primary transition-colors duration-300">Terms of Service</a>
-                <span class="text-muted">•</span>
-                <a href="#" class="hover:text-primary transition-colors duration-300">Contact</a>
+        <div class="sep"></div>
+
+        <!-- ============ Journey ============ -->
+        <h2 class="section-title">A Little About My Journey</h2>
+        <div class="sep"></div>
+
+        <div class="content reveal">
+            <p>
+                My passion for technology wasn&rsquo;t born from childhood access, but a canon
+                event, hahaha. I didn&rsquo;t grow up with a computer in my room until my
+                lovely grandmother bought me my first one when I joined college. I&rsquo;ve built
+                this journey piece by piece, brick by brick, fueled by <strong>long nights</strong>,
+                <strong>insatiable curiosity</strong>, and a genuine love for understanding how
+                things work. I&rsquo;m currently a 4th year Computer Engineering student at UDOM.
+            </p>
+            <p>
+                I see computer &amp; software engineering as more than just writing code;
+                it&rsquo;s about <strong>solving real problems</strong> and making digital
+                experiences feel <strong>smooth, fast, and genuinely useful</strong>. I have a
+                keen eye for performance, robust structure, and elegant aesthetics. Every detail
+                matters to me because I believe in building things that people actually enjoy
+                using, a blend of functionality and beautiful design.
+            </p>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- ============ Competencies ============ -->
+        <h2 class="section-title">My Core Competencies</h2>
+        <div class="sep"></div>
+
+        <div class="skill-list reveal" style="padding-top: 16px;">
+            <div class="skill-row">
+                <span class="skill-check"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" /></svg></span>
+                <span>Full-stack web development (Tailwind CSS, Vanilla.js, React.js, PHP, MySQL, Sass)</span>
+            </div>
+            <div class="skill-row">
+                <span class="skill-check"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" /></svg></span>
+                <span>Python and data science (Streamlit, Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, PyTorch)</span>
+            </div>
+            <div class="skill-row">
+                <span class="skill-check"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" /></svg></span>
+                <span>IoT, system design, APIs, backend architecture</span>
+            </div>
+            <div class="skill-row">
+                <span class="skill-check"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" /></svg></span>
+                <span>Wrappers &amp; MCPs</span>
+            </div>
+            <div class="skill-row">
+                <span class="skill-check"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" /></svg></span>
+                <span>Proficient in C++ for system level programming</span>
+            </div>
+            <div class="skill-row">
+                <span class="skill-check"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" /></svg></span>
+                <span>UI/UX principles and user-centric design</span>
             </div>
         </div>
-    </footer>
+
+        <p class="note-line reveal">
+            My formal education at UDOM (CIVE) and internships at Azampay &amp; Amecore have
+            further honed my skills in building robust, scalable systems.
+        </p>
+
+        <div class="sep"></div>
+
+        <!-- ============ Workspace ============ -->
+        <h2 class="section-title">My Workspace &amp; Approach</h2>
+        <div class="sep"></div>
+
+        <div class="goals-card reveal">
+            <ul class="goal-list">
+                <li>My laptop and monitor: essential daily tools for creation.</li>
+                <li>A notebook: always close for sketching ideas and solutions.</li>
+                <li>Fueling creativity: perpetually on coffee to keep ideas flowing.</li>
+                <li>Often finding my best work during late nights with cozy playlists.</li>
+            </ul>
+        </div>
+
+        <p class="note-line reveal">I&rsquo;m ready. I&rsquo;ve been building in the dark. Now it&rsquo;s time.</p>
+
+        <div class="sep"></div>
+
+        <!-- ============ Connect ============ -->
+        <h2 class="section-title">Let&rsquo;s connect</h2>
+        <div class="sep"></div>
+
+        <div class="connect reveal">
+            <p class="connect-note">Find me on these platforms</p>
+            <div class="connect-list">
+                <a class="connect-link" href="https://github.com/zuck30" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="connect-link" href="https://www.instagram.com/sheddysilicon/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a class="connect-link" href="https://wa.me/255625534921" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a class="connect-link" href="https://www.linkedin.com/in/shadrack-john-430b32290" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="connect-link" href="mailto:mwalyangashadrack@gmail.com">Mail</a>
+            </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <footer class="site-footer">
+            <span>&copy; 2026 Sheddy.</span>
+            <span class="foot-hand">stay curious</span>
+        </footer>
+    </div>
+
+    <audio id="audio" preload="none">
+        <source src="audio/Beyond_the_Bullet_Points__Unpacking_a_Young_Technologist_s_Self-Driven_Journey_from_Tanzania_to_Tech.m4a" type="audio/mp4" />
+        Your browser does not support the audio element.
+    </audio>
 
     <script src="script.js" defer></script>
 </body>
