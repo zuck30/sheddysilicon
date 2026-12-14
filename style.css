@@ -2555,3 +2555,48 @@ ul {
     object-fit: contain;
     padding: 5px;
 }
+
+/* Real GitHub contribution chart inside the GitHub card */
+.gh-chart {
+    width: 100%;
+    max-width: 663px;
+    height: auto;
+    margin-top: 14px;
+    opacity: 0.92;
+}
+
+/* Show the whole image instead of cropping it in card frames */
+.project-thumb-inner img.img-contain {
+    object-fit: contain;
+    padding: 6px;
+}
+
+/* Portrait inside a wide card: blurred self-backdrop, full image on top */
+.project-thumb-inner .thumb-bg {
+    position: absolute;
+    inset: -8%;
+    width: 116%;
+    height: 116%;
+    object-fit: cover;
+    filter: blur(16px) saturate(1.05) brightness(0.9);
+    opacity: 0.6;
+    z-index: 0;
+}
+
+.project-thumb-inner .thumb-fg {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 4px;
+}
+
+.project-thumb-inner .project-label {
+    z-index: 2;
+}
+
+/* Near-square portrait: give its card a square image area so almost nothing is cropped */
+.project-thumb-inner.square-thumb {
+    aspect-ratio: 1 / 1;
+}
