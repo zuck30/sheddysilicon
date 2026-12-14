@@ -2,7 +2,7 @@
 
 Personal portfolio and digital garden of **Shadrack T. J. Mwalyanga** ([shadrackovsky](https://github.com/zuck30)), a software engineer from Tanzania.
 
-Live at [sheddysilicon.netlify.app](https://sheddysilicon.netlify.app).
+Live at [zuck30.github.io/sheddysilicon](https://zuck30.github.io/sheddysilicon).
 
 ## Pages
 
