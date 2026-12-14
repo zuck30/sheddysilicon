@@ -1,18 +1,18 @@
 # sheddysilicon
 
-Personal portfolio and digital garden of **Shadrack T. J. Mwalyanga** ([shadrackovsky](https://github.com/zuck30)) — a software engineer from Tanzania.
+Personal portfolio and digital garden of **Shadrack T. J. Mwalyanga** ([shadrackovsky](https://github.com/zuck30)), a software engineer from Tanzania.
 
 Live at [sheddysilicon.netlify.app](https://sheddysilicon.netlify.app).
 
 ## Pages
 
-- `index.html` — Home, professional experience, projects, and contributions
-- `about.html` — Background, skills, and workspace
-- `roadmap.html` — Learning roadmap and journey timeline
-- `blog.html` — Blog and technical writing
-- `poetry.html` — Poems
-- `setup.html` — Tools and setup
-- `plan.html`, `app.html`, `texengine.html` — Project pages
+- `index.html`: Home, professional experience, projects, and contributions
+- `about.html`: Background, skills, and workspace
+- `roadmap.html`: Learning roadmap and journey timeline
+- `blog.html`: Blog and technical writing
+- `poetry.html`: Poems
+- `setup.html`: Tools and setup
+- `plan.html`, `app.html`, `texengine.html`: Project pages
 
 ## Built with
 
