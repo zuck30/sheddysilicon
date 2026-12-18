@@ -87,7 +87,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>desktop applications</strong></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;">tauri, electron, pyqt, tkinter, rust</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">tauri, pyqt, rust</td>
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>computational finance</strong></td>
