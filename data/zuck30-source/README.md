@@ -1,6 +1,6 @@
-Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel.app) and [PapoApp](https://papoapp.netlify.app).
+Other Ongoing projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.vercel.app), [papo app](https://papoapp.netlify.app) and [neema](https://zuck30.github.io/neema/).
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> tanlo, an ongoing mobile app.
+## tanlo, an ongoing mobile app.
 
 <p align="center">
     <img src="/assets/tanlo.webp" alt="Tanlo" width="800">
@@ -15,12 +15,13 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 [![](https://img.shields.io/badge/business-ags-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz)
 [![](https://img.shields.io/badge/instagram-sheddysilicon-58a6ff?style=flat-square&labelColor=0d1117&logo=instagram&logoColor=58a6ff)](https://instagram.com/sheddysilicon)
 [![](https://img.shields.io/badge/website-zuck30.github.io-58a6ff?style=flat-square&labelColor=0d1117&logo=github&logoColor=58a6ff)](https://zuck30.github.io/zuck30)
+[![](https://img.shields.io/badge/portfolio-sheddysilicon-58a6ff?style=flat-square&labelColor=0d1117&logo=github&logoColor=58a6ff)](https://zuck30.github.io/sheddysilicon/index.html)
 [![](https://visitor-badge.laobi.icu/badge?page_id=zuck30.zuck30&color=58a6ff&labelColor=0d1117)](https://github.com/zuck30)
 [![EN](https://img.shields.io/badge/EN-58a6ff?style=flat-square&labelColor=0d1117)](https://github.com/zuck30/zuck30/blob/main/README.md)
 [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-58a6ff?style=flat-square&labelColor=0d1117)](https://github.com/zuck30/zuck30/blob/main/README.zh.md)
 
 
-## **hello** <img src="/assets/icons/emoji/wave.webp" alt="" width="30" height="30" align="absmiddle"> **i'm shadrack t.j.m**, i am a ferocious **ai - ml** and **software engineer** from tanzania <img src="/assets/icons/emoji/flag.webp" alt="" width="30" height="30" align="absmiddle">, doing web applications development, desktop applications, machine learning, retrieval-augmented generation, models fine-tuning and building systems around frontier ai models. i didn't grow up with a computer in my room until my lovely grandmother in heaven bought me my first laptop (second-hand old elitebook) when i joined college. i've built this journey fueled by tiring, long nights, insatiable curiosity, and a genuine love for understanding how things work and connected since i was a young boy. i'm obsessed with karpathy, ilya, lecun, andrew ng, bengio, radford, ian goodfellow, alex krizhevsky, georgi gerganov.
+## **hello**  **i'm shadrack timothy john mwalyanga**, i am a ferocious **ai - ml** and **software engineer** from tanzania, doing web applications development, desktop applications, machine learning, retrieval-augmented generation, models fine-tuning and building systems around frontier ai models. i didn't grow up with a computer in my room until my lovely grandmother in heaven bought me my first laptop (second-hand old elitebook) when i joined college. i've built this journey fueled by tiring, long nights, insatiable curiosity, and a genuine love for understanding how things work and connected since i was a young boy. i'm obsessed with karpathy, ilya, lecun, andrew ng, bengio, radford, ian goodfellow, alex krizhevsky, georgi gerganov.
 
 <p align="center">
     <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs&card_width=500&line_height=30" alt="zuck30's GitHub stats" width="500" /></a>
@@ -43,13 +44,13 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
   </tr>
   <tr>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/azampay-logo.jpg" alt="azampay logo"></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>azampay</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://azampay.com/">azampay</a></strong></td>
     <td style="border: 1px solid #8b949e; padding: 8px;">software engineering intern<br>internship</td>
     <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ learning<br>in public</em></td>
   </tr>
   <tr>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/amecore-logo.png" alt="amecore logo"></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>amecore</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://amecore.co.tz/">amecore</a></strong></td>
     <td style="border: 1px solid #8b949e; padding: 8px;">engineering intern<br>internship</td>
     <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ enterprise<br>systems</em></td>
   </tr>
@@ -88,7 +89,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 ## <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> technologies i use everyday.
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,ruby,django,js,ts,bash,html,css&perline=9"/>
+<img src="https://skillicons.dev/icons?i=python,ruby,rust,django,js,ts,bash,html,css&perline=9"/>
 </p>
 <p>
 <img src="https://skillicons.dev/icons?i=java,react,fastapi,tailwind,vite&perline=6"/>
@@ -136,7 +137,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>backend</strong></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;">supabase, django, springboot</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">supabase, django, springboot, laravel (php)</td>
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>desktop applications</strong></td>
@@ -477,6 +478,14 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 <p align="center">
     <a href="https://zuck30.github.io/ramani/">
         <img src="/assets/ramani-shot-1.webp" alt="Ramani screenshot 1" width="800">
+    </a>
+</p>
+
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor, a real pty terminal and 21 themes. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
+
+<p align="center">
+    <a href="https://zuck30.github.io/neema/">
+        <img src="/assets/neema.webp" alt="Neema workbench" width="800">
     </a>
 </p>
 

@@ -48,7 +48,7 @@ layout: default
         <div class="exp-left">
           <div class="exp-logo logo-cell"><img src="{{ '/images/azampay-logo.jpg' | relative_url }}" alt="Azampay logo" loading="lazy" /></div>
           <div class="exp-info">
-            <h3 class="exp-title"><a href="#roadmap">Azampay</a></h3>
+            <h3 class="exp-title"><a href="https://azampay.com/" target="_blank" rel="noopener noreferrer">Azampay</a></h3>
             <p class="exp-role">Software Engineering Intern</p>
           </div>
         </div>
@@ -66,7 +66,7 @@ layout: default
         <div class="exp-left">
           <div class="exp-logo logo-cell"><img src="{{ '/images/amecore-logo.png' | relative_url }}" alt="Amecore logo" loading="lazy" /></div>
           <div class="exp-info">
-            <h3 class="exp-title">Amecore</h3>
+            <h3 class="exp-title"><a href="https://amecore.co.tz/" target="_blank" rel="noopener noreferrer">Amecore</a></h3>
             <p class="exp-role">Engineering Intern</p>
           </div>
         </div>
@@ -179,6 +179,7 @@ layout: default
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash" class="tech-logo" title="Bash">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="tech-logo" title="HTML5">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="tech-logo" title="CSS3">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" alt="Rust" class="tech-logo" title="Rust">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" class="tech-logo" title="FastAPI">
         </div>
         <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" class="inline-emoji"></a>
@@ -291,6 +292,11 @@ layout: default
               <td>Short Swahili drama episodes streamed daily, first 15 episodes free.</td>
               <td><a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">papoapp.netlify.app</a></td>
             </tr>
+            <tr>
+              <td><strong>Neema</strong></td>
+              <td>A minimal Rust workbench for files, code and CLI agents: multi-tab editor, real pty terminal, file explorer and 21 themes with layout profiles.</td>
+              <td><a href="https://zuck30.github.io/neema/" target="_blank" rel="noopener noreferrer">zuck30.github.io/neema</a></td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -320,7 +326,7 @@ layout: default
             <tr><td><strong>Data Engineering</strong></td><td>SQL, data cleaning, pipelining, API integration</td></tr>
             <tr><td><strong>Cloud & DevOps</strong></td><td>Docker, Kubernetes, Git</td></tr>
             <tr><td><strong>Frontend</strong></td><td>React, Next.js, Vite, Tailwind CSS, shadcn/ui</td></tr>
-            <tr><td><strong>Backend</strong></td><td>Supabase, Django, Spring Boot</td></tr>
+            <tr><td><strong>Backend</strong></td><td>Supabase, Django, Spring Boot, Laravel (PHP)</td></tr>
             <tr><td><strong>Desktop Applications</strong></td><td>Tauri, PyQt, Rust</td></tr>
             <tr><td><strong>Computational Finance</strong></td><td>Quantitative modeling, algorithmic trading, risk analysis, portfolio optimization</td></tr>
           </tbody>
@@ -539,6 +545,15 @@ layout: default
         <a href="https://zuck30.github.io/ramani/" target="_blank" rel="noopener">
         <img src="{{ '/assets/ramani-shot-1.webp' | relative_url }}" alt="Ramani Screenshot 1" width="800" loading="lazy">
         </a>
+      </div>
+
+      <div class="project-gallery-item">
+        <h3 class="project-caption">Neema</h3>
+        <p class="project-desc">Neema is a minimal Rust workbench for files, code and CLI agents, with a VS Code-style layout, multi-tab editor, real pty terminal, file explorer and 21 themes with layout profiles. Built with Tauri 2, Leptos 0.8, Rust and xterm.js.</p>
+        <a href="https://zuck30.github.io/neema/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/neema.webp' | relative_url }}" alt="Neema workbench" width="800" loading="lazy">
+        </a>
+        <p class="project-desc"><a href="https://github.com/zuck30/neema" target="_blank" rel="noopener">GitHub Repository</a></p>
       </div>
 
       <div class="project-gallery-item">

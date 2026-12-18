@@ -1,6 +1,6 @@
-其他正在进行的项目：[Toppai](https://toppai.co.tz)、[Mjumbe](https://mjumbe.vercel.app) 和 [PapoApp](https://papoapp.netlify.app)。
+其他正在进行的项目：[toppai](https://toppai.co.tz)、[mjumbe](https://mjumbe.vercel.app)、[papo app](https://papoapp.netlify.app) 和 [neema](https://zuck30.github.io/neema/)。
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> tanlo，一款正在开发的移动应用。
+## tanlo，款正在开发的移动应用。
 
 <p align="center">
     <img src="/assets/tanlo.webp" alt="Tanlo" width="800">
@@ -37,12 +37,13 @@
 [![](https://img.shields.io/badge/business-ags-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz)
 [![](https://img.shields.io/badge/instagram-sheddysilicon-58a6ff?style=flat-square&labelColor=0d1117&logo=instagram&logoColor=58a6ff)](https://instagram.com/sheddysilicon)
 [![](https://img.shields.io/badge/website-zuck30.github.io-58a6ff?style=flat-square&labelColor=0d1117&logo=github&logoColor=58a6ff)](https://zuck30.github.io/zuck30)
+[![](https://img.shields.io/badge/portfolio-sheddysilicon-58a6ff?style=flat-square&labelColor=0d1117&logo=github&logoColor=58a6ff)](https://zuck30.github.io/sheddysilicon/index.html)
 [![](https://visitor-badge.laobi.icu/badge?page_id=zuck30.zuck30&color=58a6ff&labelColor=0d1117)](https://github.com/zuck30)
 [![EN](https://img.shields.io/badge/EN-58a6ff?style=flat-square&labelColor=0d1117)](https://github.com/zuck30/zuck30/blob/main/README.md)
 [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-58a6ff?style=flat-square&labelColor=0d1117)](https://github.com/zuck30/zuck30/blob/main/README.zh.md)
 
 
-## **你好** <img src="/assets/icons/emoji/wave.webp" alt="" width="30" height="30" align="absmiddle"> **我是 shadrackovsky timothy john**，一位来自坦桑尼亚 <img src="/assets/icons/emoji/flag.webp" alt="" width="30" height="30" align="absmiddle">、强悍的 **AI - ML** 与 **软件工程师**，从事 Web 应用开发、桌面应用开发、机器学习、检索增强生成（RAG）、模型微调，以及围绕前沿 AI 模型构建系统。直到我上大学时，我亲爱的祖母（在天堂）给我买了第一台笔记本电脑（一台二手的旧 EliteBook），我的房间里才有了电脑。这段旅程由疲惫的漫漫长夜、永不满足的好奇心，以及我从少年时代起对事物运作原理和相互联系的真挚热爱所推动。我痴迷于 karpathy、ilya、lecun、andrew ng、bengio、radford、ian goodfellow、alex krizhevsky、georgi gerganov。
+## **你好** **我是 shadrack timothy john mwalyanga**，位来自坦桑尼亚 、强悍的 **AI - ML** 与 **软件工程师**，从事 Web 应用开发、桌面应用开发、机器学习、检索增强生成（RAG）、模型微调，以及围绕前沿 AI 模型构建系统。直到我上大学时，我亲爱的祖母（在天堂）给我买了第一台笔记本电脑（台二手的旧 EliteBook），我的房间里才有了电脑。这段旅程由疲惫的漫漫长夜、永不满足的好奇心，以及我从少年时代起对事物运作原理和相互联系的真挚热爱所推动。我痴迷于 karpathy、ilya、lecun、andrew ng、bengio、radford、ian goodfellow、alex krizhevsky、georgi gerganov。
 
 <p align="center">
     <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs&card_width=500&line_height=30" alt="zuck30 的 GitHub 统计" width="500" /></a>
@@ -52,7 +53,7 @@
 
 ## 我的工作方式。
 
-我分四步工作：发现、架构、构建、打磨。最后一步有一个简单的检验标准：当再拿掉任何东西都会改变它的本质时，这个网站才算完成。我坚持六条原则。第一条：界面由一个个决定构成，而最小的那些决定，往往决定了作品是经过深思熟虑，还是出于偶然。
+我分四步工作：发现、架构、构建、打磨。最后 步有一个简单的检验标准：当再拿掉任何东西都会改变它的本质时，这个网站才算完成。我坚持六条原则。第条：界面由 个个决定构成，而最小的那些决定，往往决定了作品是经过深思熟虑，还是出于偶然。
 
 ## <img src="/assets/icons/emoji/briefcase.webp" alt="" width="30" height="30" align="absmiddle"> 专业经历。
 
@@ -65,13 +66,13 @@
   </tr>
   <tr>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/azampay-logo.jpg" alt="azampay logo"></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>azampay</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://azampay.com/">azampay</a></strong></td>
     <td style="border: 1px solid #8b949e; padding: 8px;">软件工程实习生<br>实习</td>
     <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ 公开学习<br>在实战中成长</em></td>
   </tr>
   <tr>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/amecore-logo.png" alt="amecore logo"></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>amecore</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://amecore.co.tz/">amecore</a></strong></td>
     <td style="border: 1px solid #8b949e; padding: 8px;">工程实习生<br>实习</td>
     <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ 企业<br>系统</em></td>
   </tr>
@@ -110,7 +111,7 @@
 ## <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> 我每天使用的技术。
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,ruby,django,js,ts,bash,html,css&perline=9"/>
+<img src="https://skillicons.dev/icons?i=python,ruby,rust,django,js,ts,bash,html,css&perline=9"/>
 </p>
 <p>
 <img src="https://skillicons.dev/icons?i=java,react,fastapi,tailwind,vite&perline=6"/>
@@ -157,7 +158,7 @@
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>后端</strong></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;">supabase、django、springboot</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">supabase、django、springboot、laravel（php）</td>
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>桌面应用</strong></td>
@@ -491,6 +492,14 @@
 <p align="center">
     <a href="https://zuck30.github.io/ramani/">
         <img src="/assets/ramani-shot-1.webp" alt="Ramani Screenshot 1" width="800">
+    </a>
+</p>
+
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> neema。它是一个极简的 Rust 工作台，用于文件、代码和 CLI 智能体，带多标签编辑器、真实 pty 终端和 21 套主题。使用 Tauri 2、Leptos 0.8 和 xterm.js 构建。见 [github.com/zuck30/neema](https://github.com/zuck30/neema) 和 [zuck30.github.io/neema](https://zuck30.github.io/neema/)。
+
+<p align="center">
+    <a href="https://zuck30.github.io/neema/">
+        <img src="/assets/neema.webp" alt="Neema 工作台" width="800">
     </a>
 </p>
 
